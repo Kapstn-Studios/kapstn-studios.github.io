@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="google-site-verification" content="OB6ThSI40kOqImdfjRUzBG8xYrJgDSYW6yJHjaOwfGw">
 <title>Sailing game, puzzle game and OCR app for Android | Kpstn Studios</title>
-<meta name="description" content="No Paddle, a sailing boat game. Tiny Courier, a relaxing 3D puzzle game that plays offline. Scanaria, an OCR app and document scanner. Boomlets, a pod-blasting puzzle arcade game. All on Google Play.">
+<meta name="description" content="No Paddle, a sailing boat game. Tiny Courier, a relaxing 3D puzzle game that plays offline. Scanaria, an OCR app and document scanner. Boomlets, a pod-blasting puzzle arcade game. Low Gear, a one-thumb truck driving game. All on Google Play.">
 <meta name="theme-color" content="#101418">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Kpstn Studios: Android games and apps">
-<meta property="og:description" content="A sailing boat game, a relaxing 3D puzzle game, a pod-blasting puzzle arcade game and an OCR scanner app for Android, all on Google Play.">
+<meta property="og:description" content="A sailing boat game, a relaxing 3D puzzle game, a pod-blasting puzzle arcade game, a truck driving game and an OCR scanner app for Android, all on Google Play.">
 <meta property="og:url" content="https://kapstn-studios.github.io/">
 <meta property="og:image" content="https://kapstn-studios.github.io/assets/tinycourier-feature.webp">
 <meta name="twitter:card" content="summary_large_image">
@@ -124,6 +124,15 @@ a{color:inherit}
 .boom .icon{box-shadow:0 0 0 1.5px rgba(46,42,74,.18),0 8px 18px rgba(46,42,74,.28)}
 .boom .shots{scrollbar-color:rgba(46,42,74,.35) transparent}
 
+/* Low Gear: the store art's dusk sky over asphalt, with the road-sign yellow */
+.gear{background:linear-gradient(165deg,#4c4f95 0%,#3b3768 50%,#2e2c33 100%);color:#fff7ea}
+.gear .name{font-weight:900;text-transform:uppercase;letter-spacing:-.01em}
+.gear .kicker{color:#ffd14d}
+.gear .desc{color:#f1ecf7}
+.gear .chips li{background:rgba(255,255,255,.12);color:#fff7ea}
+.gear .go{background:#ffd14d;color:#16151a;box-shadow:inset 0 0 0 2px #16151a,0 5px 0 #b8912c}
+.gear .badge{background:#ffd14d;color:#16151a}
+
 /* upcoming */
 .soon-grid{display:grid;gap:16px;grid-template-columns:1fr}
 .next{position:relative;border-radius:22px;overflow:hidden;background:var(--panel);scroll-margin-top:16px;
@@ -170,16 +179,17 @@ footer a{color:var(--text);white-space:nowrap}
 @media (min-width:640px){
   .wrap{padding:0 24px}
   .hero{padding:44px 0 40px}
-  .quick{grid-template-columns:repeat(2,1fr);max-width:none}
+  .quick{display:flex;flex-wrap:wrap;justify-content:center;max-width:none}
+  .quick li{flex:0 1 calc((100% - 20px)/3)}
   .q{flex-direction:column;text-align:center;padding:18px 12px 16px;gap:10px}
   .q img{width:72px;height:72px;border-radius:18px}
   .qt{flex:none;align-items:center}
   .get{min-width:120px}
-  .soon-grid{grid-template-columns:repeat(2,1fr)}
+  .soon-grid{grid-template-columns:minmax(0,540px)}
   .go{display:inline-flex}
 }
 @media (min-width:900px){
-  .quick{grid-template-columns:repeat(4,1fr)}
+  .quick li{flex-basis:calc((100% - 40px)/5)}
   .app{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);align-items:stretch}
   .app.flip .info{order:2}
   .info{padding:34px 34px 30px;display:flex;flex-direction:column;justify-content:center}
@@ -227,21 +237,26 @@ footer a{color:var(--text);white-space:nowrap}
     {
      "@type": "ListItem",
      "position": 1,
-     "url": "https://kapstn-studios.github.io/boomlets/"
+     "url": "https://kapstn-studios.github.io/low-gear/"
     },
     {
      "@type": "ListItem",
      "position": 2,
-     "url": "https://kapstn-studios.github.io/tiny-courier/"
+     "url": "https://kapstn-studios.github.io/boomlets/"
     },
     {
      "@type": "ListItem",
      "position": 3,
-     "url": "https://kapstn-studios.github.io/scanaria/"
+     "url": "https://kapstn-studios.github.io/tiny-courier/"
     },
     {
      "@type": "ListItem",
      "position": 4,
+     "url": "https://kapstn-studios.github.io/scanaria/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
      "url": "https://kapstn-studios.github.io/no-paddle/"
     }
    ]
@@ -264,8 +279,15 @@ footer a{color:var(--text);white-space:nowrap}
 
   <header class="hero" id="top">
     <h1>Games and apps for <em>Android</em>.</h1>
-    <p>A pod-blasting puzzle game, a sailing boat game, a relaxing puzzle game and an OCR scanner app are on Google&nbsp;Play today. Two more are on the way.</p>
+    <p>A truck driving game, a pod-blasting puzzle game, a sailing boat game, a relaxing puzzle game and an OCR scanner app are on Google&nbsp;Play today. One more is on the way.</p>
     <ul class="quick" aria-label="Get our apps on Google Play">
+      <li>
+        <a class="q" data-app="com.manpreetgugga.lowgear" href="https://play.google.com/store/apps/details?id=com.manpreetgugga.lowgear&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio">
+          <img src="assets/lowgear-icon.webp" alt="" width="52" height="52">
+          <span class="qt"><b>Low Gear</b><small>Truck driving game</small></span>
+          <span class="get">Get<span class="vh"> Low Gear on Google Play</span></span>
+        </a>
+      </li>
       <li>
         <a class="q" data-app="com.manpreetgugga.boomlets" href="https://play.google.com/store/apps/details?id=com.manpreetgugga.boomlets&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio">
           <img src="assets/boomlets-icon.webp" alt="" width="52" height="52">
@@ -300,12 +322,47 @@ footer a{color:var(--text);white-space:nowrap}
   <main>
     <h2 class="label" id="apps"><b>Out now</b> On Google Play</h2>
 
+    <section class="app gear" id="low-gear" aria-labelledby="gear-name">
+      <div class="info">
+        <div class="top">
+          <img class="icon" src="assets/lowgear-icon.webp" alt="" width="88" height="88">
+          <div>
+            <h3 class="name" id="gear-name">Low Gear<span class="badge">NEW</span></h3>
+            <p class="kicker">A one-thumb truck driving game</p>
+          </div>
+        </div>
+        <p class="desc">Your delivery truck is loaded to the top and rolls on its own. Hold to brake, let go to roll. Take a bend too fast and parcels fly off the back; brake at the right moment and you roll into the yard with the whole load.</p>
+        <ul class="chips">
+          <li>60 levels</li><li>5 routes</li><li>180 stars</li><li>One-thumb controls</li><li>Plays offline</li>
+        </ul>
+        <div>
+          <a class="go" data-app="com.manpreetgugga.lowgear"
+             href="https://play.google.com/store/apps/details?id=com.manpreetgugga.lowgear&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.6v18.8c0 .5.5.8.9.6l16.3-9.4c.4-.3.4-.9 0-1.2L4.9 2c-.4-.2-.9.1-.9.6Z"/></svg>
+            Get it on Google Play
+          </a>
+        </div>
+        <a class="policy" href="low-gear/">More about Low Gear</a> <span class="policy" aria-hidden="true">&nbsp;·&nbsp;</span> <a class="policy" href="https://manpreetgugga.github.io/lowgear/privacy.html">Privacy policy</a>
+      </div>
+      <div class="media">
+        <img class="banner" src="assets/lowgear-feature.webp" alt="Low Gear: a red truck with parcels rolling downhill at sunset" width="1024" height="500">
+        <div class="shots" tabindex="0" role="group" aria-label="Low Gear screenshots">
+          <img src="assets/lowgear-1.webp" alt="A loaded truck on a cliff road: hold to brake, let go to roll" width="540" height="960" loading="lazy">
+          <img src="assets/lowgear-2.webp" alt="Truck Run in the rain: brake before the hairpin" width="540" height="960" loading="lazy">
+          <img src="assets/lowgear-3.webp" alt="Highway Run with a lorry ahead: traffic ahead, ease off" width="540" height="960" loading="lazy">
+          <img src="assets/lowgear-4.webp" alt="Ghat Run: give way on busy hill roads" width="540" height="960" loading="lazy">
+          <img src="assets/lowgear-5.webp" alt="Trail Run: mud tracks and loose parcels" width="540" height="960" loading="lazy">
+          <img src="assets/lowgear-6.webp" alt="A perfect delivery with three stars: deliver it all for 3 stars" width="540" height="960" loading="lazy">
+        </div>
+      </div>
+    </section>
+
     <section class="app flip boom" id="boomlets" aria-labelledby="boom-name">
       <div class="info">
         <div class="top">
           <img class="icon" src="assets/boomlets-icon.webp" alt="" width="88" height="88">
           <div>
-            <h3 class="name" id="boom-name">Boomlets<span class="badge">NEW</span></h3>
+            <h3 class="name" id="boom-name">Boomlets</h3>
             <p class="kicker">A cozy 3D puzzle arcade game</p>
           </div>
         </div>
@@ -438,18 +495,6 @@ footer a{color:var(--text);white-space:nowrap}
     <h2 class="label" id="upcoming"><b>Upcoming</b> In the workshop</h2>
 
     <div class="soon-grid">
-      <article class="next" id="low-gear">
-        <img class="banner" src="assets/lowgear-feature.webp" alt="Low Gear: a red truck with parcels rolling downhill at sunset" width="1024" height="500" loading="lazy">
-        <div class="body">
-          <div class="head">
-            <img class="icon" src="assets/lowgear-icon.webp" alt="" width="64" height="64" loading="lazy">
-            <h3>Low Gear</h3>
-          </div>
-          <p>A little red delivery truck, a full bed of parcels and one control: the brake. Ease off, brake late and get the load there in one piece.</p>
-          <ul class="chips"><li class="state">Coming soon</li><li>One-thumb driving</li><li>5 routes</li></ul>
-        </div>
-      </article>
-
       <article class="next" id="paper-town">
         <img class="banner" src="assets/papertown-feature.webp" alt="Paper Town: a canal town built from notebook paper" width="1024" height="500" loading="lazy">
         <div class="body">
@@ -491,8 +536,10 @@ footer a{color:var(--text);white-space:nowrap}
   </main>
 
   <footer>
-    <p><a href="no-paddle/">No Paddle: sailing boat game</a> · <a href="tiny-courier/">Tiny Courier: relaxing puzzle game</a> · <a href="scanaria/">Scanaria: OCR app and document scanner</a></p>
+    <p><a href="low-gear/">Low Gear: truck driving game</a> · <a href="boomlets/">Boomlets: pod blast puzzle game</a> · <a href="no-paddle/">No Paddle: sailing boat game</a> · <a href="tiny-courier/">Tiny Courier: relaxing puzzle game</a> · <a href="scanaria/">Scanaria: OCR app and document scanner</a></p>
     <p>
+      <a href="https://play.google.com/store/apps/details?id=com.manpreetgugga.lowgear">Low Gear on Google Play</a> ·
+      <a href="https://play.google.com/store/apps/details?id=com.manpreetgugga.boomlets">Boomlets on Google Play</a> ·
       <a href="https://play.google.com/store/apps/details?id=com.manpreetgugga.tinycourier">Tiny Courier on Google Play</a> ·
       <a href="https://play.google.com/store/apps/details?id=com.manpreet.fileocr">Scanaria on Google Play</a> ·
       <a href="https://play.google.com/store/apps/details?id=io.github.manpreetgugga.boatify">No Paddle on Google Play</a>
