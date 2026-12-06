@@ -190,6 +190,7 @@ footer a{color:var(--text);white-space:nowrap}
 }
 @media (min-width:900px){
   .quick li{flex-basis:calc((100% - 40px)/5)}
+  .soon-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .app{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);align-items:stretch}
   .app.flip .info{order:2}
   .info{padding:34px 34px 30px;display:flex;flex-direction:column;justify-content:center}
@@ -279,7 +280,7 @@ footer a{color:var(--text);white-space:nowrap}
 
   <header class="hero" id="top">
     <h1>Games and apps for <em>Android</em>.</h1>
-    <p>A truck driving game, a pod-blasting puzzle game, a sailing boat game, a relaxing puzzle game and an OCR scanner app are on Google&nbsp;Play today. One more is on the way.</p>
+    <p>A truck driving game, a pod-blasting puzzle game, a sailing boat game, a relaxing puzzle game and an OCR scanner app are on Google&nbsp;Play today. Two more are on the way.</p>
     <ul class="quick" aria-label="Get our apps on Google Play">
       <li>
         <a class="q" data-app="com.manpreetgugga.lowgear" href="https://play.google.com/store/apps/details?id=com.manpreetgugga.lowgear&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio">
@@ -495,6 +496,17 @@ footer a{color:var(--text);white-space:nowrap}
     <h2 class="label" id="upcoming"><b>Upcoming</b> In the workshop</h2>
 
     <div class="soon-grid">
+      <article class="next" id="tiffin-stack">
+        <img class="banner" src="assets/tiffinstack-feature.webp" alt="Tiffin Stack: steel lunch boxes stacked under night market lights" width="1024" height="500" loading="lazy">
+        <div class="body">
+          <div class="head">
+            <img class="icon" src="assets/tiffinstack-icon.webp" alt="" width="64" height="64">
+            <h3>Tiffin Stack</h3>
+          </div>
+          <p>Customers wait at a busy night market counter, each wanting a tiffin of steel lunch boxes stacked in a set order. Move boxes between stacks and serve every order before you run out of moves.</p>
+          <ul class="chips"><li class="state">In testing</li><li>Stacking puzzle</li><li>2000 levels</li></ul>
+        </div>
+      </article>
       <article class="next" id="paper-town">
         <img class="banner" src="assets/papertown-feature.webp" alt="Paper Town: a canal town built from notebook paper" width="1024" height="500" loading="lazy">
         <div class="body">

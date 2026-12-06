@@ -1,6 +1,6 @@
 # Kpstn Studios
 
-> Kpstn Studios makes Android games and apps on Google Play: Low Gear, a one-thumb truck driving game; Boomlets, a cozy 3D puzzle arcade game; Tiny Courier, a relaxing 3D puzzle game; No Paddle, a sailing boat game; and Scanaria, an OCR app and document scanner. One more game is on the way.
+> Kpstn Studios makes Android games and apps on Google Play: Low Gear, a one-thumb truck driving game; Boomlets, a cozy 3D puzzle arcade game; Tiny Courier, a relaxing 3D puzzle game; No Paddle, a sailing boat game; and Scanaria, an OCR app and document scanner. Two more games are on the way.
 
 All five apps are on Google Play for Android, and none needs an account. Each page below has the full details and a "Good to know" section that answers common questions.
 
@@ -23,6 +23,7 @@ All five apps are on Google Play for Android, and none needs an account. Each pa
 
 ## Coming soon
 
+- Tiffin Stack (in testing): a stacking puzzle set at a busy night market. Customers wait at the counter, each wanting a tiffin of steel lunch boxes stacked in a set order; move boxes between stacks and serve every order before you run out of moves. 2000 levels.
 - Paper Town (in development): a folded paper letter crosses a pop-up book of paper worlds, refolding into origami shapes to get past whatever blocks the way. A 3D adventure.
 
 ## Optional
