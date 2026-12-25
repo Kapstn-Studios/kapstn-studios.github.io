@@ -1,11 +1,13 @@
 # Kpstn Studios
 
-> Kpstn Studios makes Android games and apps on Google Play: Low Gear, a one-thumb truck driving game; Boomlets, a cozy 3D puzzle arcade game; Tiny Courier, a relaxing 3D puzzle game; No Paddle, a sailing boat game; and Scanaria, an OCR app and document scanner. Two more games are on the way.
+> Kpstn Studios makes Android games and apps on Google Play: Paper Town, a 3D origami adventure; Tiffin Stack, a food sort puzzle; Low Gear, a one-thumb truck driving game; Boomlets, a cozy 3D puzzle arcade game; Tiny Courier, a relaxing 3D puzzle game; No Paddle, a sailing boat game; and Scanaria, an OCR app and document scanner.
 
-All five apps are on Google Play for Android, and none needs an account. Each page below has the full details and a "Good to know" section that answers common questions.
+All seven apps are on Google Play for Android, and none needs an account. Each page below has the full details and a "Good to know" section that answers common questions.
 
 ## Games and apps
 
+- [Paper Town](https://kapstn-studios.github.io/paper-town/): A 3D origami adventure. A paper letter has to reach the post box: refold it at any moment into 18 origami shapes (a frog that jumps, a boat, a plane that glides, a fish, a kite, a lantern, a sled and more) to cross a pop-up book of paper worlds. 25 levels: four in each of 6 worlds (Paper Town, Tide Market, Windy Peaks, Lantern Night, Winter Card and The Print Shop) and a final level that joins them. 150 hidden stars, best times, unlockable paper patterns, checkpoints and no lives to run out of. In English, Spanish, French, German, Brazilian Portuguese, Japanese and Korean. Plays offline with no account; optional Google Play Games sign-in for 20 achievements and a copy of your progress. Free with ads: a full-screen ad can play between levels from the third level on, never while you play, and a one-time Remove ads purchase turns them off. Android 10 and up.
+- [Tiffin Stack](https://kapstn-studios.github.io/tiffin-stack/): A cozy food sort puzzle set at a busy night market. Customers wait at the counter, each wanting a tiffin of steel lunch boxes stacked in a set order: tap a stack to lift its top box, tap another to drop it, and serve every order before you run out of moves. 2000 levels, a rush hour every 10th level, a new puzzle every day, no timers, and every level can be won. Undo, hints and an extra stack help when you are stuck. Plays offline with no account; optional Google Play Games sign-in for 19 achievements and a copy of your progress. Free with ads: none in the first 5 levels, a small banner from level 6, a short ad now and then after a win from level 11, and an optional video for five more moves. Android 7.0 and up.
 - [Low Gear](https://kapstn-studios.github.io/low-gear/): A one-thumb truck driving game. The delivery truck is loaded to the top and rolls on its own: hold anywhere to brake, let go to roll, and keep every parcel on board. Take a bend too fast and parcels fly off the back. 60 levels across 5 routes (Truck Run with hot brakes and an engine brake, Cliff Run, Highway Run with ambulances and police, Trail Run with loose parcels, and Ghat Run on busy two-way hill roads), up to 3 stars per level and 180 in all; stars open the next route. Plays offline with no account; optional Google Play Games sign-in for 18 achievements and a copy of your progress. Free with ads: now and then a short ad between levels, never while driving, and an optional ad for one extra star after a one- or two-star run.
 - [Boomlets](https://kapstn-studios.github.io/boomlets/): A cozy 3D puzzle arcade game. Help Pip, a little sprout with a big fizz, clear 25 floating worlds: drop a fizzy pod, step back and watch it pop in a plus-shaped blast that breaks crates, sets off other pods and sends critters packing. 150 levels, 25 boss battles, 450 stars, one-finger controls (tap to walk, double-tap to drop a pod), and every world adds a new twist such as conveyor belts, tides, ice, mirrors or magnets. Plays offline with no account. Free to play with ads: a short ad for an extra life or to open a new world early, and now and then an ad between levels.
 - [Tiny Courier](https://kapstn-studios.github.io/tiny-courier/): A calm, cozy 3D logic puzzle game. A little walking mailbox has parcels to deliver: turn floating clay islands, slide bridges, ride lifts and bring every parcel to the pad of its colour. 460 levels in 7 worlds, no timers, no lives, hints and undo, colour-blind friendly, and the puzzles play offline. Free to download. The first 20 levels have no ads; after that a short ad plays now and then between levels, never in the middle of a puzzle and never as a banner.
@@ -14,6 +16,8 @@ All five apps are on Google Play for Android, and none needs an account. Each pa
 
 ## Get them on Google Play
 
+- [Paper Town: Origami Delivery on Google Play](https://play.google.com/store/apps/details?id=com.kpstnstudios.papertown&referrer=utm_source%3Dllms_txt%26utm_medium%3Dai)
+- [Tiffin Stack: Food Sort Puzzle on Google Play](https://play.google.com/store/apps/details?id=com.kpstnstudios.tiffinstack&referrer=utm_source%3Dllms_txt%26utm_medium%3Dai)
 - [Low Gear: Truck Driving Game on Google Play](https://play.google.com/store/apps/details?id=com.manpreetgugga.lowgear&referrer=utm_source%3Dllms_txt%26utm_medium%3Dai)
 - [Boomlets: Pod Blast Puzzle on Google Play](https://play.google.com/store/apps/details?id=com.manpreetgugga.boomlets&referrer=utm_source%3Dllms_txt%26utm_medium%3Dai)
 - [Tiny Courier on Google Play](https://play.google.com/store/apps/details?id=com.manpreetgugga.tinycourier&referrer=utm_source%3Dllms_txt%26utm_medium%3Dai)
@@ -21,17 +25,14 @@ All five apps are on Google Play for Android, and none needs an account. Each pa
 - [Scanaria on Google Play](https://play.google.com/store/apps/details?id=com.manpreet.fileocr&referrer=utm_source%3Dllms_txt%26utm_medium%3Dai)
 - [All apps by Kpstn Studios on Google Play](https://play.google.com/store/apps/developer?id=Kpstn+Studios)
 
-## Coming soon
-
-- Tiffin Stack (in testing): a stacking puzzle set at a busy night market. Customers wait at the counter, each wanting a tiffin of steel lunch boxes stacked in a set order; move boxes between stacks and serve every order before you run out of moves. 2000 levels.
-- Paper Town (in development): a folded paper letter crosses a pop-up book of paper worlds, refolding into origami shapes to get past whatever blocks the way. A 3D adventure.
-
 ## Optional
 
 - [Studio home page](https://kapstn-studios.github.io/)
 - [Kpstn Studios on YouTube](https://www.youtube.com/@KapstnStudios/shorts): short gameplay videos of the studio's games.
 - [Work with Kpstn Studios](https://kapstn-studios.github.io/#contact): Android apps and games built from first idea to Google Play.
 - [Boomlets website](https://manpreetgugga.github.io/boomlets/): the game's own site, with the boss gallery.
+- [Paper Town privacy policy](https://kapstn-studios.github.io/paper-town/privacy/)
+- [Tiffin Stack privacy policy](https://kapstn-studios.github.io/tiffin-stack/privacy/)
 - [Low Gear privacy policy](https://manpreetgugga.github.io/lowgear/privacy.html)
 - [Boomlets privacy policy](https://manpreetgugga.github.io/boomlets/privacy.html)
 - [Tiny Courier privacy policy](https://github.com/manpreetgugga/toolcourier/blob/main/PRIVACY.md)

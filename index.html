@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="google-site-verification" content="OB6ThSI40kOqImdfjRUzBG8xYrJgDSYW6yJHjaOwfGw">
 <title>Sailing game, puzzle game and OCR app for Android | Kpstn Studios</title>
-<meta name="description" content="No Paddle, a sailing boat game. Tiny Courier, a relaxing 3D puzzle game that plays offline. Scanaria, an OCR app and document scanner. Boomlets, a pod-blasting puzzle arcade game. Low Gear, a one-thumb truck driving game. All on Google Play.">
+<meta name="description" content="Paper Town, an origami adventure game. Tiffin Stack, a food sort puzzle. No Paddle, a sailing boat game. Tiny Courier, a relaxing 3D puzzle game that plays offline. Scanaria, an OCR app and document scanner. Boomlets, a pod-blasting puzzle arcade game. Low Gear, a one-thumb truck driving game. All on Google Play.">
 <meta name="theme-color" content="#101418">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Kpstn Studios: Android games and apps">
-<meta property="og:description" content="A sailing boat game, a relaxing 3D puzzle game, a pod-blasting puzzle arcade game, a truck driving game and an OCR scanner app for Android, all on Google Play.">
+<meta property="og:description" content="An origami adventure, a food sort puzzle, a sailing boat game, a relaxing 3D puzzle game, a pod-blasting puzzle arcade game, a truck driving game and an OCR scanner app for Android, all on Google Play.">
 <meta property="og:url" content="https://kapstn-studios.github.io/">
 <meta property="og:image" content="https://kapstn-studios.github.io/assets/tinycourier-feature.webp">
 <meta name="twitter:card" content="summary_large_image">
@@ -131,23 +131,27 @@ a{color:inherit}
 .gear .desc{color:#f1ecf7}
 .gear .chips li{background:rgba(255,255,255,.12);color:#fff7ea}
 .gear .go{background:#ffd14d;color:#16151a;box-shadow:inset 0 0 0 2px #16151a,0 5px 0 #b8912c}
-.gear .badge{background:#ffd14d;color:#16151a}
 
-/* upcoming */
-.soon-grid{display:grid;gap:16px;grid-template-columns:1fr}
-.next{position:relative;border-radius:22px;overflow:hidden;background:var(--panel);scroll-margin-top:16px;
-  box-shadow:0 14px 30px rgba(0,0,0,.3),inset 0 1px 0 rgba(255,255,255,.08)}
-.next::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;border:1px solid var(--line)}
-.next .banner{aspect-ratio:1024/500}
-.next .body{padding:0 18px 20px}
-.next .head{display:flex;align-items:flex-end;gap:12px;margin-top:-26px;position:relative}
-.next .icon{width:64px;height:64px;border-radius:16px;box-shadow:0 0 0 3px var(--panel),0 8px 18px rgba(0,0,0,.35)}
-.next h3{margin:0 0 4px;font-size:22px;line-height:1.1;font-weight:850;letter-spacing:-.02em}
-.next p{margin:12px 0 0;font-size:15px;line-height:1.5;color:#d9d3ca}
-.next .chips li{background:rgba(255,255,255,.08);color:var(--text)}
-.next .chips .state{background:rgba(255,138,61,.16);color:#ffb37f}
-.paper-icon{display:grid;place-items:center;background:linear-gradient(160deg,#fbf6ea,#e7dcc6);color:#3b6ea5}
-.paper-icon svg{width:36px;height:36px}
+/* Paper Town: ruled notebook paper, with the frog's green */
+.paper{background:linear-gradient(90deg,transparent 0 13px,rgba(226,92,84,.55) 13px 15px,transparent 15px),
+  repeating-linear-gradient(180deg,transparent 0 33px,rgba(82,126,196,.10) 33px 35px),
+  linear-gradient(165deg,#faf7ee 0%,#f1ecdc 60%,#e6dfca 100%);color:#272b33}
+.paper .kicker{color:#2f5d91}
+.paper .chips li{background:#dfe6e4;color:#272b33}
+.paper .go{background:#8cbf73;color:#16240f;box-shadow:0 5px 0 #56803f}
+.paper .badge{background:#272b33;color:#f7f3e6}
+.paper .icon{box-shadow:0 0 0 1.5px rgba(39,43,51,.16),0 8px 18px rgba(39,43,51,.26)}
+.paper .shots{scrollbar-color:rgba(39,43,51,.35) transparent}
+
+/* Tiffin Stack: the night market's navy, its yellow title and green Play button */
+.tiffin{background:linear-gradient(165deg,#2f3f86 0%,#23306c 50%,#171f4c 100%);color:#fff}
+.tiffin .name{font-weight:900}
+.tiffin .name>span:first-child{color:#ffc94b}
+.tiffin .kicker{color:#ffc94b}
+.tiffin .desc{color:#e9ecff}
+.tiffin .chips li{background:rgba(255,255,255,.13);color:#fff}
+.tiffin .go{background:#2bd893;color:#07301f;box-shadow:0 5px 0 #14935f}
+.tiffin .badge{background:#ffc94b;color:#1b2352}
 
 /* contact */
 .contact{margin:34px 0 0;padding:30px 20px 24px;border-radius:28px;text-align:center;scroll-margin-top:16px;
@@ -185,12 +189,10 @@ footer a{color:var(--text);white-space:nowrap}
   .q img{width:72px;height:72px;border-radius:18px}
   .qt{flex:none;align-items:center}
   .get{min-width:120px}
-  .soon-grid{grid-template-columns:minmax(0,540px)}
   .go{display:inline-flex}
 }
+@media (min-width:760px){.quick li{flex-basis:calc((100% - 30px)/4)}}
 @media (min-width:900px){
-  .quick li{flex-basis:calc((100% - 40px)/5)}
-  .soon-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .app{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);align-items:stretch}
   .app.flip .info{order:2}
   .info{padding:34px 34px 30px;display:flex;flex-direction:column;justify-content:center}
@@ -238,26 +240,36 @@ footer a{color:var(--text);white-space:nowrap}
     {
      "@type": "ListItem",
      "position": 1,
-     "url": "https://kapstn-studios.github.io/low-gear/"
+     "url": "https://kapstn-studios.github.io/paper-town/"
     },
     {
      "@type": "ListItem",
      "position": 2,
-     "url": "https://kapstn-studios.github.io/boomlets/"
+     "url": "https://kapstn-studios.github.io/tiffin-stack/"
     },
     {
      "@type": "ListItem",
      "position": 3,
-     "url": "https://kapstn-studios.github.io/tiny-courier/"
+     "url": "https://kapstn-studios.github.io/low-gear/"
     },
     {
      "@type": "ListItem",
      "position": 4,
-     "url": "https://kapstn-studios.github.io/scanaria/"
+     "url": "https://kapstn-studios.github.io/boomlets/"
     },
     {
      "@type": "ListItem",
      "position": 5,
+     "url": "https://kapstn-studios.github.io/tiny-courier/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 6,
+     "url": "https://kapstn-studios.github.io/scanaria/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 7,
      "url": "https://kapstn-studios.github.io/no-paddle/"
     }
    ]
@@ -273,15 +285,28 @@ footer a{color:var(--text);white-space:nowrap}
     <a class="brand" href="#top" aria-label="Kpstn Studios"><img src="logo.svg" alt="" width="30" height="30">KPSTN STUDIOS</a>
     <nav class="nav" aria-label="Sections">
       <a href="#apps">Apps</a>
-      <a href="#upcoming">Upcoming</a>
       <a href="#contact">Contact</a>
     </nav>
   </div>
 
   <header class="hero" id="top">
     <h1>Games and apps for <em>Android</em>.</h1>
-    <p>A truck driving game, a pod-blasting puzzle game, a sailing boat game, a relaxing puzzle game and an OCR scanner app are on Google&nbsp;Play today. Two more are on the way.</p>
+    <p>An origami adventure, a food sort puzzle, a truck driving game, a pod-blasting puzzle game, a sailing boat game, a relaxing puzzle game and an OCR scanner app, all on Google&nbsp;Play.</p>
     <ul class="quick" aria-label="Get our apps on Google Play">
+      <li>
+        <a class="q" data-app="com.kpstnstudios.papertown" href="https://play.google.com/store/apps/details?id=com.kpstnstudios.papertown&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio">
+          <img src="assets/papertown-icon.webp" alt="" width="52" height="52">
+          <span class="qt"><b>Paper Town</b><small>Origami adventure</small></span>
+          <span class="get">Get<span class="vh"> Paper Town on Google Play</span></span>
+        </a>
+      </li>
+      <li>
+        <a class="q" data-app="com.kpstnstudios.tiffinstack" href="https://play.google.com/store/apps/details?id=com.kpstnstudios.tiffinstack&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio">
+          <img src="assets/tiffinstack-icon.webp" alt="" width="52" height="52">
+          <span class="qt"><b>Tiffin Stack</b><small>Food sort puzzle</small></span>
+          <span class="get">Get<span class="vh"> Tiffin Stack on Google Play</span></span>
+        </a>
+      </li>
       <li>
         <a class="q" data-app="com.manpreetgugga.lowgear" href="https://play.google.com/store/apps/details?id=com.manpreetgugga.lowgear&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio">
           <img src="assets/lowgear-icon.webp" alt="" width="52" height="52">
@@ -323,12 +348,82 @@ footer a{color:var(--text);white-space:nowrap}
   <main>
     <h2 class="label" id="apps"><b>Out now</b> On Google Play</h2>
 
+    <section class="app paper" id="paper-town" aria-labelledby="paper-name">
+      <div class="info">
+        <div class="top">
+          <img class="icon" src="assets/papertown-icon.webp" alt="" width="88" height="88">
+          <div>
+            <h3 class="name" id="paper-name">Paper Town<span class="badge">NEW</span></h3>
+            <p class="kicker">A 3D origami adventure</p>
+          </div>
+        </div>
+        <p class="desc">A letter has to reach the post box, and it is made of paper. Fold it into a frog to jump, a boat to cross a canal or a plane to glide over a gap, and refold it at any moment to get through a pop-up book of paper worlds.</p>
+        <ul class="chips">
+          <li>25 levels</li><li>6 worlds</li><li>18 origami folds</li><li>150 stars</li><li>Plays offline</li>
+        </ul>
+        <div>
+          <a class="go" data-app="com.kpstnstudios.papertown"
+             href="https://play.google.com/store/apps/details?id=com.kpstnstudios.papertown&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.6v18.8c0 .5.5.8.9.6l16.3-9.4c.4-.3.4-.9 0-1.2L4.9 2c-.4-.2-.9.1-.9.6Z"/></svg>
+            Get it on Google Play
+          </a>
+        </div>
+        <div><a class="policy" href="paper-town/">More about Paper Town</a> <span class="policy" aria-hidden="true">&nbsp;·&nbsp;</span> <a class="policy" href="paper-town/privacy/">Privacy policy</a></div>
+      </div>
+      <div class="media">
+        <img class="banner" src="assets/papertown-feature.webp" alt="Paper Town, Origami Delivery: a green origami frog on ruled notebook paper" width="1024" height="500">
+        <div class="shots wide" tabindex="0" role="group" aria-label="Paper Town screenshots">
+          <img src="assets/papertown-1.webp" alt="Paper Town: the frog on a street of notebook paper, under a striped awning" width="800" height="450" loading="lazy">
+          <img src="assets/papertown-2.webp" alt="Tide Market: the fish on a deck beside a sea channel" width="800" height="450" loading="lazy">
+          <img src="assets/papertown-3.webp" alt="Windy Peaks: the kite in the shelter of a paper screen" width="800" height="450" loading="lazy">
+          <img src="assets/papertown-4.webp" alt="Lantern Night: the lantern in a dark alley with a flame ahead" width="800" height="450" loading="lazy">
+          <img src="assets/papertown-5.webp" alt="Winter Card: the snowflake on snow, between rows of paper pines" width="800" height="450" loading="lazy">
+          <img src="assets/papertown-6.webp" alt="The Print Shop: the ball on blotting paper, facing a cardboard wall" width="800" height="450" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section class="app flip tiffin" id="tiffin-stack" aria-labelledby="tiffin-name">
+      <div class="info">
+        <div class="top">
+          <img class="icon" src="assets/tiffinstack-icon.webp" alt="" width="88" height="88">
+          <div>
+            <h3 class="name" id="tiffin-name"><span>Tiffin</span> Stack<span class="badge">NEW</span></h3>
+            <p class="kicker">A food sort puzzle</p>
+          </div>
+        </div>
+        <p class="desc">The night market is busy, and every customer wants a tiffin of steel lunch boxes stacked in a set order. Tap to lift a box, tap to drop it, and serve everyone before you run out of moves. No timers, and a fresh puzzle every day.</p>
+        <ul class="chips">
+          <li>2000 levels</li><li>Daily puzzle</li><li>No timers</li><li>One-tap controls</li><li>Plays offline</li>
+        </ul>
+        <div>
+          <a class="go" data-app="com.kpstnstudios.tiffinstack"
+             href="https://play.google.com/store/apps/details?id=com.kpstnstudios.tiffinstack&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.6v18.8c0 .5.5.8.9.6l16.3-9.4c.4-.3.4-.9 0-1.2L4.9 2c-.4-.2-.9.1-.9.6Z"/></svg>
+            Get it on Google Play
+          </a>
+        </div>
+        <div><a class="policy" href="tiffin-stack/">More about Tiffin Stack</a> <span class="policy" aria-hidden="true">&nbsp;·&nbsp;</span> <a class="policy" href="tiffin-stack/privacy/">Privacy policy</a></div>
+      </div>
+      <div class="media">
+        <img class="banner" src="assets/tiffinstack-feature.webp" alt="Tiffin Stack: steel lunch boxes stacked under night market lights" width="1024" height="500">
+        <div class="shots" tabindex="0" role="group" aria-label="Tiffin Stack screenshots">
+          <img src="assets/tiffinstack-1.webp" alt="Sort the lunch boxes: tap to lift, tap to drop" width="540" height="960" loading="lazy">
+          <img src="assets/tiffinstack-2.webp" alt="Serving orders close together for a combo" width="540" height="960" loading="lazy">
+          <img src="assets/tiffinstack-3.webp" alt="Rush hour: a harder board that pays double coins" width="540" height="960" loading="lazy">
+          <img src="assets/tiffinstack-4.webp" alt="Today's special: a fresh board every day" width="540" height="960" loading="lazy">
+          <img src="assets/tiffinstack-5.webp" alt="The level list: 2000 levels, up to 3 stars on each" width="540" height="960" loading="lazy">
+          <img src="assets/tiffinstack-6.webp" alt="The progress screen with stars, rush hours and the daily streak" width="540" height="960" loading="lazy">
+        </div>
+      </div>
+    </section>
+
     <section class="app gear" id="low-gear" aria-labelledby="gear-name">
       <div class="info">
         <div class="top">
           <img class="icon" src="assets/lowgear-icon.webp" alt="" width="88" height="88">
           <div>
-            <h3 class="name" id="gear-name">Low Gear<span class="badge">NEW</span></h3>
+            <h3 class="name" id="gear-name">Low Gear</h3>
             <p class="kicker">A one-thumb truck driving game</p>
           </div>
         </div>
@@ -343,7 +438,7 @@ footer a{color:var(--text);white-space:nowrap}
             Get it on Google Play
           </a>
         </div>
-        <a class="policy" href="low-gear/">More about Low Gear</a> <span class="policy" aria-hidden="true">&nbsp;·&nbsp;</span> <a class="policy" href="https://manpreetgugga.github.io/lowgear/privacy.html">Privacy policy</a>
+        <div><a class="policy" href="low-gear/">More about Low Gear</a> <span class="policy" aria-hidden="true">&nbsp;·&nbsp;</span> <a class="policy" href="https://manpreetgugga.github.io/lowgear/privacy.html">Privacy policy</a></div>
       </div>
       <div class="media">
         <img class="banner" src="assets/lowgear-feature.webp" alt="Low Gear: a red truck with parcels rolling downhill at sunset" width="1024" height="500">
@@ -378,7 +473,7 @@ footer a{color:var(--text);white-space:nowrap}
             Get it on Google Play
           </a>
         </div>
-        <a class="policy" href="boomlets/">More about Boomlets</a> <span class="policy" aria-hidden="true">&nbsp;·&nbsp;</span> <a class="policy" href="https://manpreetgugga.github.io/boomlets/privacy.html">Privacy policy</a>
+        <div><a class="policy" href="boomlets/">More about Boomlets</a> <span class="policy" aria-hidden="true">&nbsp;·&nbsp;</span> <a class="policy" href="https://manpreetgugga.github.io/boomlets/privacy.html">Privacy policy</a></div>
       </div>
       <div class="media">
         <img class="banner" src="assets/boomlets-feature.webp" alt="Boomlets: Pip the sprout beside a fizzy pod" width="1024" height="500">
@@ -413,7 +508,7 @@ footer a{color:var(--text);white-space:nowrap}
             Get it on Google Play
           </a>
         </div>
-        <a class="policy" href="tiny-courier/">More about Tiny Courier</a> <span class="policy" aria-hidden="true">&nbsp;·&nbsp;</span> <a class="policy" href="https://github.com/manpreetgugga/toolcourier/blob/main/PRIVACY.md">Privacy policy</a>
+        <div><a class="policy" href="tiny-courier/">More about Tiny Courier</a> <span class="policy" aria-hidden="true">&nbsp;·&nbsp;</span> <a class="policy" href="https://github.com/manpreetgugga/toolcourier/blob/main/PRIVACY.md">Privacy policy</a></div>
       </div>
       <div class="media">
         <img class="banner" src="assets/tinycourier-feature.webp" alt="Tiny Courier, a relaxing 3D puzzle game: a clay island floating in a lavender sky" width="1024" height="500">
@@ -447,7 +542,7 @@ footer a{color:var(--text);white-space:nowrap}
             Get it on Google Play
           </a>
         </div>
-        <a class="policy" href="scanaria/">More about Scanaria</a>
+        <div><a class="policy" href="scanaria/">More about Scanaria</a></div>
       </div>
       <div class="media">
         <div class="shots" tabindex="0" role="group" aria-label="Scanaria screenshots">
@@ -480,7 +575,7 @@ footer a{color:var(--text);white-space:nowrap}
             Get it on Google Play
           </a>
         </div>
-        <a class="policy" href="no-paddle/">More about No Paddle</a> <span class="policy" aria-hidden="true">&nbsp;·&nbsp;</span> <a class="policy" href="https://github.com/manpreetgugga/boatify/blob/main/PRIVACY.md">Privacy policy</a>
+        <div><a class="policy" href="no-paddle/">More about No Paddle</a> <span class="policy" aria-hidden="true">&nbsp;·&nbsp;</span> <a class="policy" href="https://github.com/manpreetgugga/boatify/blob/main/PRIVACY.md">Privacy policy</a></div>
       </div>
       <div class="media">
         <img class="banner" src="assets/nopaddle-feature.webp" alt="No Paddle sailing game: a small boat sailing by the wind" width="1024" height="500" loading="lazy">
@@ -492,35 +587,6 @@ footer a{color:var(--text);white-space:nowrap}
         </div>
       </div>
     </section>
-
-    <h2 class="label" id="upcoming"><b>Upcoming</b> In the workshop</h2>
-
-    <div class="soon-grid">
-      <article class="next" id="tiffin-stack">
-        <img class="banner" src="assets/tiffinstack-feature.webp" alt="Tiffin Stack: steel lunch boxes stacked under night market lights" width="1024" height="500" loading="lazy">
-        <div class="body">
-          <div class="head">
-            <img class="icon" src="assets/tiffinstack-icon.webp" alt="" width="64" height="64">
-            <h3>Tiffin Stack</h3>
-          </div>
-          <p>Customers wait at a busy night market counter, each wanting a tiffin of steel lunch boxes stacked in a set order. Move boxes between stacks and serve every order before you run out of moves.</p>
-          <ul class="chips"><li class="state">In testing</li><li>Stacking puzzle</li><li>2000 levels</li></ul>
-        </div>
-      </article>
-      <article class="next" id="paper-town">
-        <img class="banner" src="assets/papertown-feature.webp" alt="Paper Town: a canal town built from notebook paper" width="1024" height="500" loading="lazy">
-        <div class="body">
-          <div class="head">
-            <div class="icon paper-icon" aria-hidden="true">
-              <svg viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round" d="M21 3 3 10.2l6.8 3L21 3Zm0 0-7.2 18-4-7.800"/></svg>
-            </div>
-            <h3>Paper Town</h3>
-          </div>
-          <p>A folded paper letter crosses a pop-up book of paper worlds, refolding into origami shapes to get past whatever blocks the way.</p>
-          <ul class="chips"><li class="state">In development</li><li>3D adventure</li><li>Origami folds</li></ul>
-        </div>
-      </article>
-    </div>
 
     <section class="contact" id="contact" aria-labelledby="contact-title">
       <p class="eyebrow">Work with us</p>
@@ -548,8 +614,10 @@ footer a{color:var(--text);white-space:nowrap}
   </main>
 
   <footer>
-    <p><a href="low-gear/">Low Gear: truck driving game</a> · <a href="boomlets/">Boomlets: pod blast puzzle game</a> · <a href="no-paddle/">No Paddle: sailing boat game</a> · <a href="tiny-courier/">Tiny Courier: relaxing puzzle game</a> · <a href="scanaria/">Scanaria: OCR app and document scanner</a></p>
+    <p><a href="paper-town/">Paper Town: origami adventure game</a> · <a href="tiffin-stack/">Tiffin Stack: food sort puzzle</a> · <a href="low-gear/">Low Gear: truck driving game</a> · <a href="boomlets/">Boomlets: pod blast puzzle game</a> · <a href="no-paddle/">No Paddle: sailing boat game</a> · <a href="tiny-courier/">Tiny Courier: relaxing puzzle game</a> · <a href="scanaria/">Scanaria: OCR app and document scanner</a></p>
     <p>
+      <a href="https://play.google.com/store/apps/details?id=com.kpstnstudios.papertown">Paper Town on Google Play</a> ·
+      <a href="https://play.google.com/store/apps/details?id=com.kpstnstudios.tiffinstack">Tiffin Stack on Google Play</a> ·
       <a href="https://play.google.com/store/apps/details?id=com.manpreetgugga.lowgear">Low Gear on Google Play</a> ·
       <a href="https://play.google.com/store/apps/details?id=com.manpreetgugga.boomlets">Boomlets on Google Play</a> ·
       <a href="https://play.google.com/store/apps/details?id=com.manpreetgugga.tinycourier">Tiny Courier on Google Play</a> ·
