@@ -6,208 +6,226 @@
 <meta name="google-site-verification" content="OB6ThSI40kOqImdfjRUzBG8xYrJgDSYW6yJHjaOwfGw">
 <title>Sailing game, puzzle game and OCR app for Android | Kpstn Studios</title>
 <meta name="description" content="Paper Town, an origami adventure game. Tiffin Stack, a food sort puzzle. No Paddle, a sailing boat game. Tiny Courier, a relaxing 3D puzzle game that plays offline. Scanaria, an OCR app and document scanner. Boomlets, a pod-blasting puzzle arcade game. Low Gear, a one-thumb truck driving game. All on Google Play.">
-<meta name="theme-color" content="#101418">
+<meta name="theme-color" content="#ffffff">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Kpstn Studios: Android games and apps">
 <meta property="og:description" content="An origami adventure, a food sort puzzle, a sailing boat game, a relaxing 3D puzzle game, a pod-blasting puzzle arcade game, a truck driving game and an OCR scanner app for Android, all on Google Play.">
 <meta property="og:url" content="https://kapstn-studios.github.io/">
-<meta property="og:image" content="https://kapstn-studios.github.io/assets/tinycourier-feature.webp">
+<meta property="og:image" content="https://kapstn-studios.github.io/assets/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://kapstn-studios.github.io/">
 <link rel="icon" type="image/svg+xml" href="logo.svg">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/barlow-condensed-700.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-:root{color-scheme:dark;--ink:#101418;--panel:#171d23;--line:rgba(255,255,255,.10);--text:#f3efe9;--muted:#b9b2a8;--accent:#ff8a3d}
+@font-face{font-family:Barlow;font-weight:400;font-display:swap;src:url(assets/fonts/barlow-400.woff2) format("woff2")}
+@font-face{font-family:Barlow;font-weight:600;font-display:swap;src:url(assets/fonts/barlow-600.woff2) format("woff2")}
+@font-face{font-family:"Barlow Condensed";font-weight:700;font-display:swap;src:url(assets/fonts/barlow-condensed-700.woff2) format("woff2")}
+/* The games' own lettering (names only) */
+@font-face{font-family:"Barlow Condensed";font-weight:800;font-style:italic;font-display:swap;src:url(assets/fonts/barlow-condensed-800i.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-weight:1000;font-display:swap;src:url(assets/fonts/nunito-1000-names.woff) format("woff")}
+@font-face{font-family:"Baloo 2";font-weight:800;font-display:swap;src:url(assets/fonts/baloo2-800-name.woff) format("woff")}
+@font-face{font-family:"Inter Display";font-weight:900;font-display:swap;src:url(assets/fonts/inter-display-900-name.woff) format("woff")}
+
+:root{--ink:#14161a;--body:Barlow,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--head:"Barlow Condensed",Barlow,"Arial Narrow",system-ui,sans-serif;--gut:clamp(18px,4vw,44px)}
 *{box-sizing:border-box}
-html{background:var(--ink);scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5;
-  background:
-    radial-gradient(60rem 40rem at -10% -5%,rgba(183,91,31,.34),transparent 60%),
-    radial-gradient(55rem 38rem at 110% 12%,rgba(122,98,176,.30),transparent 60%),
-    radial-gradient(60rem 40rem at 50% 108%,rgba(15,76,92,.50),transparent 60%),
-    var(--ink);
-  background-attachment:fixed}
-img{display:block;max-width:100%}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;background:#fff}
+body{margin:0;color:var(--ink);font:400 17px/1.55 var(--body)}
+img,video,svg{display:block}
+img,video{max-width:100%;height:auto}
 a{color:inherit}
-:focus-visible{outline:3px solid #fff;outline-offset:3px;border-radius:8px}
-.wrap{width:100%;max-width:1120px;margin:0 auto;padding:0 16px}
-
-/* top bar */
-.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 0}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-size:13px;font-weight:800;letter-spacing:.22em}
-.brand img{width:30px;height:30px;border-radius:8px}
-.nav{display:flex;gap:4px}
-.nav a{text-decoration:none;font-size:14px;font-weight:700;color:var(--muted);padding:8px 12px;border-radius:999px}
-.nav a:hover{color:var(--text);background:rgba(255,255,255,.08)}
-
-/* hero */
-.hero{padding:10px 0 22px;text-align:center}
-.hero h1{margin:0 auto;max-width:15ch;font-size:clamp(34px,8.4vw,68px);line-height:1.02;font-weight:850;letter-spacing:-.03em;text-wrap:balance}
-.hero h1 em{font-style:normal;color:var(--accent)}
-.hero p{margin:12px auto 0;max-width:46ch;font-size:clamp(16px,2.2vw,19px);color:var(--muted);text-wrap:pretty}
-.quick{display:grid;gap:10px;grid-template-columns:minmax(0,1fr);max-width:440px;margin:22px auto 0;padding:0;list-style:none;text-align:left}
-.q{display:flex;align-items:center;gap:12px;min-height:68px;padding:8px 10px 8px 8px;border-radius:18px;text-decoration:none;
-  background:rgba(255,255,255,.07);box-shadow:inset 0 0 0 1px var(--line);transition:background .12s ease,transform .12s ease}
-.q:hover{background:rgba(255,255,255,.12)}
-.q:active{transform:scale(.985)}
-.q img{width:52px;height:52px;border-radius:13px;flex:none;box-shadow:0 0 0 1px rgba(255,255,255,.16)}
-.qt{flex:1;min-width:0;display:flex;flex-direction:column;line-height:1.25}
-.qt b{font-size:17px;font-weight:800;letter-spacing:-.01em}
-.qt small{font-size:13px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-@media (max-width:374px){.qt small{white-space:normal}}
-.get{flex:none;min-width:72px;text-align:center;padding:11px 18px;border-radius:999px;background:var(--accent);color:#2a1705;font-size:15.5px;font-weight:850}
+ul{list-style:none;margin:0;padding:0}
+h1,h2,h3,p{margin:0}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px;border-radius:4px}
+[hidden]{display:none!important}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 
-.label{display:flex;align-items:center;gap:12px;margin:34px 0 16px;font-size:13px;font-weight:800;letter-spacing:.22em;color:var(--muted);text-transform:uppercase}
-.label::after{content:"";flex:1;height:1px;background:var(--line)}
-.label b{color:var(--text);font-weight:800}
+/* Each game's colours: --c ground, --k ink, --b button, --bk button ink */
+.paper{--c:#f8f4e8;--k:#272b33;--b:#272b33;--bk:#fff;
+  background:
+    linear-gradient(90deg,transparent var(--rm),#e58a84 var(--rm),#e58a84 calc(var(--rm) + 2px),transparent calc(var(--rm) + 2px)),
+    repeating-linear-gradient(180deg,transparent 0 32px,#cfdaea 32px 33px),#f8f4e8;--rm:12px}
+.tiffin{--c:#263478;--k:#fff;--b:#ffc94b;--bk:#1b2350}
+.gear{--c:#ffd14d;--k:#16151a;--b:#16151a;--bk:#ffd14d}
+.boom{--c:#b5d8ec;--k:#2e2a4a;--b:#2e2a4a;--bk:#fff}
+.courier{--c:#d3c6e6;--k:#33284d;--b:#ff8a3d;--bk:#2b1a0b}
+.scan{--c:#a9511a;--k:#fff;--b:#fff;--bk:#713813}
+.paddle{--c:#0f4c5c;--k:#eef7f5;--b:#ff6b35;--bk:#10212a}
+.tiffin,.gear,.boom,.courier,.scan,.paddle{background:var(--c)}
+.paper,.tiffin,.gear,.boom,.courier,.scan,.paddle{color:var(--k)}
 
-/* live app cards */
-.app{position:relative;border-radius:28px;overflow:hidden;margin-bottom:20px;scroll-margin-top:16px;
-  box-shadow:0 18px 40px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.12)}
-.app::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;border:1px solid rgba(255,255,255,.10)}
-.banner{width:100%;height:auto;aspect-ratio:1024/500;object-fit:cover}
-.info{padding:20px 20px 22px}
-.top{display:flex;gap:16px;align-items:center}
-.icon{width:76px;height:76px;border-radius:18px;flex:none;box-shadow:0 0 0 1.5px rgba(255,255,255,.22),0 8px 18px rgba(0,0,0,.35)}
-.name{margin:0;font-size:30px;line-height:1.05;font-weight:850;letter-spacing:-.02em}
-.kicker{margin:6px 0 0;font-size:12.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
-.desc{margin:16px 0 0;font-size:16.5px;line-height:1.45;max-width:52ch}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;padding:0;list-style:none}
-.chips li{font-size:13px;font-weight:700;padding:6px 11px;border-radius:999px}
-.go{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:18px;min-height:56px;padding:0 22px;
-  border-radius:16px;font-size:18px;font-weight:850;text-decoration:none;transition:transform .12s ease,filter .12s ease}
-.go:hover{filter:brightness(1.06)}
-.go:active{transform:scale(.98);filter:brightness(.95)}
-.go svg{width:20px;height:20px;flex:none}
-.policy{display:inline-block;margin-top:12px;font-size:13.5px;opacity:.8}
-.badge{display:inline-block;vertical-align:middle;position:relative;top:-3px;margin-left:8px;
-  font-size:11px;font-weight:900;letter-spacing:.12em;font-style:normal;padding:5px 9px;border-radius:999px}
-.shots{display:flex;gap:12px;overflow-x:auto;padding:4px 20px 22px;scroll-snap-type:x proximity;scrollbar-width:thin;
-  scrollbar-color:rgba(255,255,255,.3) transparent;-webkit-overflow-scrolling:touch}
-.shots img{flex:none;height:300px;width:auto;border-radius:14px;scroll-snap-align:center;
-  box-shadow:0 0 0 1px rgba(0,0,0,.18),0 10px 20px rgba(0,0,0,.28)}
-.shots.wide img{height:176px}
+.nm{font-family:Barlow,sans-serif;font-weight:600;letter-spacing:-.01em}
+.nm i{font-style:inherit}
+.tiffin .nm{font-family:"Baloo 2",Barlow,sans-serif;font-weight:800;letter-spacing:0}
+.tiffin .nm i{color:#ffc94b}
+.gear .nm{font-family:var(--head);font-weight:700;text-transform:uppercase;letter-spacing:.01em}
+.boom .nm,.courier .nm{font-family:Nunito,Barlow,sans-serif;font-weight:1000;letter-spacing:-.02em}
+.scan .nm{font-family:"Inter Display",Barlow,sans-serif;font-weight:900;letter-spacing:-.03em}
+.paddle .nm{font-family:var(--head);font-weight:800;font-style:italic;text-transform:uppercase;letter-spacing:0}
+.paddle .nm i{color:#ff6b35}
 
-/* Tiny Courier: the clay world's lavender sky, with the orange of its moving parts */
-.courier{background:linear-gradient(165deg,#ded3ee 0%,#cdbfe2 55%,#b9a8d4 100%);color:#33284d}
-.courier .kicker{color:#6a4fa0}
-.courier .chips li{background:rgba(51,40,77,.10);color:#33284d}
-.courier .go{background:#ff8a3d;color:#33210f}
-.courier .badge{background:#33284d;color:#f3ecff}
-.courier .icon{box-shadow:0 0 0 1.5px rgba(51,40,77,.18),0 8px 18px rgba(51,40,77,.28)}
-.courier .shots{scrollbar-color:rgba(51,40,77,.35) transparent}
+/* Top */
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px var(--gut);min-height:60px}
+.brand{white-space:nowrap;display:flex;align-items:center;gap:10px;min-height:44px;text-decoration:none;font:700 23px/1 var(--head)}
+.brand img{border-radius:8px}
+.bar nav{display:flex;align-items:center;gap:4px}
+.bar nav a,.motion{white-space:nowrap;display:flex;align-items:center;min-height:44px;padding:0 12px;border:0;background:none;color:inherit;font:600 16px/1 var(--body);text-decoration:none;cursor:pointer;border-radius:8px}
+.bar nav a:hover,.motion:hover{background:#eceef1}
+h1{padding:6px var(--gut) 18px;font:700 clamp(30px,4.3vw,50px)/1.04 var(--head);letter-spacing:-.005em;text-wrap:balance}
 
-/* Scanaria: the store art's copper */
-.scanaria{background:linear-gradient(140deg,#b75b1f 0%,#94461a 55%,#713813 100%)}
-.scanaria .kicker{color:#f7cfa8}
-.scanaria .desc{color:#fff3e6}
-.scanaria .chips li{background:rgba(255,255,255,.16);color:#fff}
-.scanaria .go{background:#fff;color:#713813}
+@media (max-width:480px){.bar nav{gap:0}.bar nav a,.motion{padding:0 9px;font-size:15px}.bar nav a{margin-right:-9px}.brand{font-size:21px;gap:8px}}
 
-/* No Paddle: the game's sea, brass and signal orange */
-.paddle{background:linear-gradient(160deg,#0f4c5c 0%,#0b2a3c 60%,#081d29 100%)}
-.paddle .name{font-style:italic;font-weight:900;text-transform:uppercase;letter-spacing:-.01em}
-.paddle .name span{color:#ff6b35}
-.paddle .kicker{color:#d9a441}
-.paddle .desc{color:#e8f4f2}
-.paddle .chips li{background:rgba(232,244,242,.12);color:#e8f4f2}
-.paddle .go{background:#ff6b35;color:#0b2a3c}
+/* The shelf: seven boxes, one turned to show its front */
+.box{position:relative}
+.spine{color:inherit;background:none;border:0;padding:0;cursor:pointer;font:inherit;text-align:left}
+.spine img{border-radius:12px;flex:none}
+.get,.go{display:inline-flex;align-items:center;justify-content:center;min-height:44px;border-radius:8px;background:var(--b);color:var(--bk);font-weight:600;text-decoration:none;white-space:nowrap}
+.go{min-height:52px;padding:0 22px;font-size:18px}
+.go:hover,.get:hover{text-decoration:underline;text-underline-offset:4px}
+.say p{font-size:18px;line-height:1.4;text-wrap:pretty}
+.acts{display:flex;align-items:center;gap:18px}
+.more{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-underline-offset:4px}
+.cover video{width:100%;object-fit:cover;background:var(--c)}
 
-/* Boomlets: the game's sky-to-cream backdrop, with Pip's pod yellow */
-.boom{background:linear-gradient(170deg,#a9cbe0 0%,#cfe6d2 50%,#fff4e2 100%);color:#2e2a4a}
-.boom .name{font-weight:900}
-.boom .kicker{color:#3d7f77}
-.boom .chips li{background:rgba(46,42,74,.10);color:#2e2a4a}
-.boom .go{background:#ffd166;color:#2e2a4a;box-shadow:0 5px 0 #c99a3c}
-.boom .badge{background:#2e2a4a;color:#ffd166}
-.boom .icon{box-shadow:0 0 0 1.5px rgba(46,42,74,.18),0 8px 18px rgba(46,42,74,.28)}
-.boom .shots{scrollbar-color:rgba(46,42,74,.35) transparent}
-
-/* Low Gear: the store art's dusk sky over asphalt, with the road-sign yellow */
-.gear{background:linear-gradient(165deg,#4c4f95 0%,#3b3768 50%,#2e2c33 100%);color:#fff7ea}
-.gear .name{font-weight:900;text-transform:uppercase;letter-spacing:-.01em}
-.gear .kicker{color:#ffd14d}
-.gear .desc{color:#f1ecf7}
-.gear .chips li{background:rgba(255,255,255,.12);color:#fff7ea}
-.gear .go{background:#ffd14d;color:#16151a;box-shadow:inset 0 0 0 2px #16151a,0 5px 0 #b8912c}
-
-/* Paper Town: ruled notebook paper, with the frog's green */
-.paper{background:linear-gradient(90deg,transparent 0 13px,rgba(226,92,84,.55) 13px 15px,transparent 15px),
-  repeating-linear-gradient(180deg,transparent 0 33px,rgba(82,126,196,.10) 33px 35px),
-  linear-gradient(165deg,#faf7ee 0%,#f1ecdc 60%,#e6dfca 100%);color:#272b33}
-.paper .kicker{color:#2f5d91}
-.paper .chips li{background:#dfe6e4;color:#272b33}
-.paper .go{background:#8cbf73;color:#16240f;box-shadow:0 5px 0 #56803f}
-.paper .badge{background:#272b33;color:#f7f3e6}
-.paper .icon{box-shadow:0 0 0 1.5px rgba(39,43,51,.16),0 8px 18px rgba(39,43,51,.26)}
-.paper .shots{scrollbar-color:rgba(39,43,51,.35) transparent}
-
-/* Tiffin Stack: the night market's navy, its yellow title and green Play button */
-.tiffin{background:linear-gradient(165deg,#2f3f86 0%,#23306c 50%,#171f4c 100%);color:#fff}
-.tiffin .name{font-weight:900}
-.tiffin .name>span:first-child{color:#ffc94b}
-.tiffin .kicker{color:#ffc94b}
-.tiffin .desc{color:#e9ecff}
-.tiffin .chips li{background:rgba(255,255,255,.13);color:#fff}
-.tiffin .go{background:#2bd893;color:#07301f;box-shadow:0 5px 0 #14935f}
-.tiffin .badge{background:#ffc94b;color:#1b2352}
-
-/* contact */
-.contact{margin:34px 0 0;padding:30px 20px 24px;border-radius:28px;text-align:center;scroll-margin-top:16px;
-  background:linear-gradient(150deg,rgba(255,138,61,.20),rgba(122,98,176,.18) 60%,rgba(15,76,92,.28));
-  box-shadow:inset 0 0 0 1px var(--line),0 18px 40px rgba(0,0,0,.3)}
-.eyebrow{margin:0;font-size:13px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--accent)}
-.contact h2{margin:8px 0 0;font-size:clamp(28px,6vw,44px);line-height:1.05;font-weight:850;letter-spacing:-.025em}
-.lead{margin:12px auto 0;max-width:44ch;font-size:16.5px;color:#d9d3ca;text-wrap:pretty}
-.ways{display:grid;gap:10px;grid-template-columns:1fr;max-width:440px;margin:22px auto 0;text-align:left}
-.way{display:flex;align-items:center;gap:14px;min-height:64px;padding:10px 16px;border-radius:18px;text-decoration:none;
-  background:rgba(255,255,255,.08);box-shadow:inset 0 0 0 1px var(--line);transition:background .12s ease,transform .12s ease}
-.way:hover{background:rgba(255,255,255,.14)}
-.way:active{transform:scale(.985)}
-.way svg{width:24px;height:24px;flex:none;color:var(--accent)}
-.way span{display:flex;flex-direction:column;min-width:0;line-height:1.3}
-.way small{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
-.way b{font-size:16px;font-weight:800;overflow-wrap:anywhere}
-.way.mail{background:var(--accent);color:#2a1705;box-shadow:none}
-.way.mail:hover{background:var(--accent);filter:brightness(1.06)}
-.way.mail svg,.way.mail small{color:#2a1705}
-@media (min-width:900px){.contact{padding:44px 34px 38px}.ways{grid-template-columns:1.5fr 1fr 1fr;max-width:860px}}
-
-footer{margin:40px 0 0;padding:26px 0 34px;border-top:1px solid var(--line);color:var(--muted);font-size:13.5px;line-height:1.6;text-align:center}
-footer p{margin:0 0 10px}
-footer a{color:var(--text);white-space:nowrap}
-
-@media (max-width:389px){.kicker{font-size:11px;letter-spacing:.06em}.name{font-size:27px}.nav a{padding:8px 9px}}
-@media (max-width:479px){.brand{white-space:nowrap}.nav a[href="#apps"]{display:none}.way.mail b{font-size:14.5px}}
-@media (min-width:640px){
-  .wrap{padding:0 24px}
-  .hero{padding:44px 0 40px}
-  .quick{display:flex;flex-wrap:wrap;justify-content:center;max-width:none}
-  .quick li{flex:0 1 calc((100% - 20px)/3)}
-  .q{flex-direction:column;text-align:center;padding:18px 12px 16px;gap:10px}
-  .q img{width:72px;height:72px;border-radius:18px}
-  .qt{flex:none;align-items:center}
-  .get{min-width:120px}
-  .go{display:inline-flex}
+@media (max-width:899px){
+  .box{display:grid;grid-template-columns:1fr auto;align-items:center}
+  .spine{display:grid;grid-template-columns:auto 1fr;column-gap:12px;align-items:center;padding:7px 8px 7px var(--gut);min-height:62px}
+  .spine img{grid-row:1/3}
+  .spine .nm{align-self:end;font-size:23px;line-height:1.05}
+  .spine .kd{align-self:start;font-size:14px;line-height:1.3}
+  .get{margin-right:var(--gut);padding:0 18px}
+  .paper .spine{padding-left:max(var(--gut),22px)}
+  .cover{grid-column:1/-1;display:none}
+  .open .cover{display:block}
+  .open .get{display:none}
+  .cover video{aspect-ratio:16/9}
+  .say{padding:14px var(--gut) 20px}
+  .paper .say{padding-left:max(var(--gut),22px)}
+  .say .acts{margin-top:12px}
 }
-@media (min-width:760px){.quick li{flex-basis:calc((100% - 30px)/4)}}
 @media (min-width:900px){
-  .app{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);align-items:stretch}
-  .app.flip .info{order:2}
-  .info{padding:34px 34px 30px;display:flex;flex-direction:column;justify-content:center}
-  .name{font-size:40px}
-  .icon{width:88px;height:88px;border-radius:21px}
-  .desc{font-size:17.5px}
-  .media{display:flex;flex-direction:column;justify-content:center;min-width:0;padding:22px 0}
-  .media .banner{width:calc(100% - 44px);height:auto;flex:none;margin:0 22px 14px;border-radius:16px;box-shadow:0 10px 24px rgba(0,0,0,.28)}
-  .shots{padding:4px 22px 8px}
-  .shots img{height:280px}
-  .shots.wide img{height:168px}
-  .scanaria .shots img{height:400px}
+  .shelf{--sp:clamp(78px,7.2vw,116px);display:flex;height:clamp(440px,calc(100svh - 172px),700px);container-type:inline-size;overflow:hidden}
+  .box{display:flex;flex:0 0 var(--sp);overflow:hidden;transition:flex-basis .42s cubic-bezier(.3,.75,.2,1)}
+  .box.open{flex-basis:calc(100% - 6*var(--sp))}
+  .spine{flex:0 0 var(--sp);display:flex;flex-direction:column;align-items:center;gap:18px;padding:16px 0 76px}
+  .spine .nm{writing-mode:vertical-rl;font-size:clamp(38px,3.7vw,58px);line-height:1;white-space:nowrap}
+  .spine .kd{display:none}
+  .get{position:absolute;left:10px;bottom:16px;width:calc(var(--sp) - 20px)}
+  .open .get{display:none}
+  .open .spine{cursor:default}
+  .cover{flex:none;width:calc(100cqw - 7*var(--sp));display:grid;grid-template-rows:minmax(0,1fr) auto;visibility:hidden;transition:visibility 0s .42s}
+  .open .cover{visibility:visible;transition-delay:0s}
+  .cover video{height:100%}
+  .say{display:flex;align-items:center;justify-content:space-between;gap:28px;padding:18px 24px}
+  .say p{max-width:36ch}
 }
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.go,.q{transition:none}}
+
+/* Sections */
+.in{width:100%;max-width:1240px;margin:0 auto;padding:0 var(--gut)}
+.sec{padding:clamp(52px,7vw,100px) 0}
+h2{font:700 clamp(38px,5vw,56px)/1 var(--head);text-wrap:balance}
+h2.nm{font-size:clamp(40px,5.4vw,64px);line-height:1}
+.kick{margin-top:8px;font-size:20px;font-weight:600;line-height:1.35}
+.txt>p:not(.kick):not(.acts):not(.also){margin-top:16px;max-width:58ch;text-wrap:pretty}
+.facts{display:flex;flex-wrap:wrap;gap:6px 0;margin-top:18px;font-weight:600;overflow:hidden}
+.facts li{padding:0 14px;border-left:2px solid currentColor;margin-left:-2px;line-height:1.25}
+.facts{margin-left:-14px}
+.txt .acts{margin-top:22px}
+.also{display:flex;flex-wrap:wrap;gap:0 22px;margin-top:8px}
+.also a{display:inline-flex;align-items:center;min-height:44px;text-underline-offset:4px}
+.lead{display:grid;gap:32px}
+.cap{font-weight:600}
+
+.shelf{margin-bottom:clamp(28px,4vw,56px)}
+.paper.sec{--rm:14px}
+/* The game's own title card: white paper, a strip of tape */
+.card{position:relative;width:fit-content;margin:0 0 26px -10px;padding:22px 30px 20px 24px;background:#fffdf6;box-shadow:0 1px 0 #d9d3c2,0 8px 18px rgba(39,43,51,.14);transform:rotate(-1.6deg)}
+.card::before{content:"";position:absolute;top:-13px;left:38%;width:92px;height:25px;background:#dcc88d;opacity:.92}
+.card::after{content:"";display:block;height:2px;margin-top:10px;background:currentColor;opacity:.6}
+.screen video{width:100%;border:6px solid #fff;box-shadow:0 1px 0 #c9c3b2,0 10px 24px rgba(39,43,51,.16)}
+.paper .cap{margin-top:clamp(36px,5vw,64px);font-size:20px}
+.worlds{margin-top:14px;display:grid;gap:10px}
+.worlds>li{display:grid;grid-template-columns:104px 1fr;align-items:center;gap:8px;background:#fff;padding:8px 10px}
+.worlds h3{font:600 16px/1.2 var(--body)}
+.worlds ul{display:grid;grid-template-columns:repeat(3,1fr);font-size:14px;line-height:1.2;text-align:center}
+.worlds svg{width:44px;height:44px;margin:0 auto 4px}
+
+.phones{display:flex;justify-content:center;align-items:center;gap:clamp(6px,1.4vw,16px)}
+.phones>*{flex:0 1 250px;min-width:0;width:29%;border-radius:18px;border:4px solid #0d1330}
+.phones video{flex:0 1 300px;width:38%}
+
+.roads{position:relative;background:#16151a}
+.roads video{width:100%;aspect-ratio:1080/464;max-height:86vh;object-fit:cover}
+.roads ul{position:absolute;inset:auto 0 0;display:grid;grid-template-columns:repeat(3,1fr);justify-items:center;padding-bottom:clamp(8px,2vw,24px)}
+.roads li{padding:.28em .6em .32em;background:#ffd14d;color:#16151a;border:max(2px,.1em) solid #16151a;box-shadow:0 0 0 max(2px,.1em) #ffd14d;border-radius:.25em;font:700 clamp(15px,2.2vw,30px)/1 var(--head);text-transform:uppercase}
+.gear .in{padding-block:clamp(34px,5vw,72px) clamp(44px,6vw,84px)}
+
+.half{display:grid}
+.half video{width:100%;object-fit:cover}
+.half .txt{padding:clamp(40px,5vw,72px) var(--gut)}
+.boom .in{padding-block:clamp(28px,4vw,48px) clamp(44px,6vw,76px)}
+.boom .cap{font-size:20px}
+.bosses{display:flex;flex-wrap:wrap;justify-content:center;gap:22px 0;margin-top:18px;text-align:center;font-weight:600;font-size:16px;line-height:1.25}
+.bosses li{flex:0 0 25%;padding:0 4px}
+.bosses img{height:clamp(76px,11vw,150px);width:auto;max-width:100%;margin:0 auto 8px;object-fit:contain}
+@media (min-width:700px){.bosses li{flex-basis:14.28%}}
+@media (max-width:699px){.bosses{font-size:14px}}
+
+.phone{max-width:320px;margin:0 auto;border:8px solid #2a1407;border-radius:30px;overflow:hidden;background:#2a1407}
+.phone video{width:100%;border-radius:22px}
+
+.sea{position:relative}
+.sea video{width:100%;aspect-ratio:16/9;max-height:78vh;object-fit:cover}
+.sea .in{position:absolute;inset:auto 0 0;padding-bottom:clamp(14px,3vw,40px)}
+.sea .nm{font-size:clamp(46px,9vw,120px);line-height:.92}
+.paddle>.in{padding-block:clamp(26px,4vw,52px) clamp(48px,6vw,88px)}
+.paddle>.in .txt>*:first-child{margin-top:0}
+
+.contact{background:#ff8a3d;color:#1d1008}
+.contact .txt p{font-size:19px}
+.ways li{border-top:2px solid currentColor}
+.ways li:last-child{border-bottom:2px solid currentColor}
+.ways a{display:grid;grid-template-columns:92px 1fr;align-items:center;min-height:60px;text-decoration:none;font-weight:600;font-size:clamp(17px,2vw,22px);line-height:1.25;overflow-wrap:anywhere}
+.ways span{font-weight:400;font-size:17px}
+.ways a:hover{text-decoration:underline;text-underline-offset:5px}
+
+footer{padding:40px 0 48px;font-size:16px}
+footer .in{display:grid;gap:24px}
+footer li{line-height:1.3}
+footer a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+footer a:hover{text-decoration:underline;text-underline-offset:4px}
+
+@media (min-width:700px){
+  .worlds{grid-template-columns:repeat(3,1fr)}
+  .worlds>li{grid-template-columns:1fr;gap:10px;padding:14px 10px}
+  .worlds h3{padding-left:6px}
+  footer .in{grid-template-columns:repeat(3,auto);justify-content:space-between}
+}
+@media (min-width:900px){
+  .paper.sec{--rm:max(22px,calc((100vw - 1240px)/2 + 6px))}
+  .paper .lead{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:center}
+  .tiffin .lead{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:center}
+  .gear .lead,.paddle>.lead{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px}
+  .gear .txt+.txt>p:first-child{margin-top:0}
+  .half{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch}
+  .half .txt{padding-left:max(var(--gut),calc((100vw - 1240px)/2 + var(--gut)));padding-right:56px;align-self:center}
+  .half video{height:100%;min-height:520px}
+  .half.flip .txt{order:2;padding-left:56px;padding-right:max(var(--gut),calc((100vw - 1240px)/2 + var(--gut)))}
+  .half.flip video{min-height:600px}
+  .scan .lead{grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:64px;align-items:center}
+  .contact .lead{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:64px}
+}
+@media (min-width:1180px){
+  .worlds{grid-template-columns:repeat(9,1fr);gap:8px}
+  .worlds>li{align-content:start}
+  .worlds h3{padding:0;text-align:center;min-height:2.4em;display:grid;place-items:center}
+  .worlds ul{grid-template-columns:1fr;gap:14px}
+  .worlds svg{width:56px;height:56px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.box,.cover{transition:none!important}}
 </style>
 <script type="application/ld+json">
 {
@@ -280,355 +298,277 @@ footer a{color:var(--text);white-space:nowrap}
 </script>
 </head>
 <body>
-<div class="wrap">
+<svg xmlns="http://www.w3.org/2000/svg" hidden><symbol id="acrobat" viewBox="-23 -23 46 46"><path fill="#0df299" d="M-2.9 -5.5L16.4 -21L21 -17.6L5.5 2.9L0 0Z"/><path fill="#31f4a8" d="M5.5 -2.9L21 16.4L17.6 21L-2.9 5.5L0 0Z"/><path fill="#0df299" d="M2.9 5.5L-16.4 21L-21 17.6L-5.5 -2.9L0 0Z"/><path fill="#31f4a8" d="M-5.5 2.9L-21 -16.4L-17.6 -21L2.9 -5.5L0 0Z"/><path fill="#0ac27a" d="M0 -6.7L6.7 0L0 6.7L-6.7 0Z"/></symbol><symbol id="arrow" viewBox="-23 -23 46 46"><path fill="#002f5e" d="M7.1 -9.6L9.6 -7.1L-11.3 13.8L-13.8 11.3Z"/><path fill="#26588a" d="M14 -14L7 -7L-2.8 -9.5Z"/><path fill="#003b75" d="M14 -14L7 -7L9.5 2.8Z"/><path fill="#26588a" d="M-5.2 2.7L-14.2 2.5L-20.9 9.2L-11.9 9.4Z"/><path fill="#003b75" d="M-2.7 5.2L-2.5 14.2L-9.2 20.9L-9.4 11.9Z"/></symbol><symbol id="ball" viewBox="-23 -23 46 46"><path fill="#b81d87" d="M19.9 3.9L11.3 13.9L0 21L-10.8 13.3L-19.2 3.8L-15.6 -8.6L-7 -18.7L5.9 -15.8L16.4 -9Z"/><path fill="#e624a8" d="M16.9 3.4L9.6 11.9L0 17.9L-9.2 11.4L-16.3 3.3L-13.3 -7.3L-5.9 -15.9L5 -13.3L13.9 -7.6Z"/><path fill="#e945b5" d="M-13 -5.9L-3.8 -14.7L-0.4 -3.8Z"/><path fill="#e945b5" d="M-14.7 1.3L-6.3 -2.5L-8.8 7.6Z"/><path fill="#e945b5" d="M2.1 -13.9L10.5 -9.7L3.8 -4.2Z"/><path fill="#b81d87" d="M0 -4.4L13.5 5.7L12.6 6.9L-0.9 -3.2Z"/><path fill="#b81d87" d="M0.3 -3.5L-6.9 13.3L-8.2 12.7L-1.1 -4.1Z"/><path fill="#b81d87" d="M-0.6 -3.2L-10.7 -7L-10.3 -8.1L-0.2 -4.4Z"/></symbol><symbol id="boat" viewBox="-23 -23 46 46"><path fill="#ee8174" d="M-21 -11.5L-12.6 7L0 7L0 -3.1Z"/><path fill="#eb6b5c" d="M0 -3.1L0 7L12.6 7L21 -11.5Z"/><path fill="#598cd9" fill-opacity="0.90" d="M-19.9 11.2L-10.5 9.5L0 11.2L10.5 9.5L19.9 11.2L19.9 14.1L10.5 12.4L0 14.1L-10.5 12.4L-19.9 14.1Z"/></symbol><symbol id="bookmark" viewBox="-23 -23 46 46"><path fill="#4e0c49" d="M-13 -19.3L-4.2 -11.8L-2.1 10.5L-20.2 10.5Z"/><path fill="#793374" d="M-13 -19.3L7.6 -19.3L16.4 -11.8L-4.2 -11.8Z"/><path fill="#610f5c" d="M-4.2 -11.8L16.4 -11.8L20.6 20.6L9.2 12.2L0 20.6Z"/></symbol><symbol id="crab" viewBox="-23 -23 46 46"><path fill="#5662b4" d="M-11.6 0L-19.9 4.2L-20.6 6.7L-11.6 2.7Z"/><path fill="#5662b4" d="M-10.9 2.9L-18.9 9.7L-18.5 12.2L-10.1 5.5Z"/><path fill="#5662b4" d="M-9.2 5.5L-15.5 14.3L-14.3 16.4L-7.6 7.1Z"/><path fill="#5662b4" d="M11.6 2.7L20.6 6.7L19.9 4.2L11.6 0Z"/><path fill="#5662b4" d="M10.1 5.5L18.5 12.2L18.9 9.7L10.9 2.9Z"/><path fill="#5662b4" d="M7.6 7.1L14.3 16.4L15.5 14.3L9.2 5.5Z"/><path fill="#818ee5" d="M-10.9 -2.1L-16.8 -7.6L-20.6 -13L-15.5 -13.4L-13.9 -20.6L-9.7 -13L-7.1 -4.6Z"/><path fill="#6b7ae0" d="M7.1 -4.6L9.7 -13L13.9 -20.6L15.5 -13.4L20.6 -13L16.8 -7.6L10.9 -2.1Z"/><path fill="#818ee5" d="M0 -8.8L-8.4 -7.6L-15.1 -1.7L-13 4.6L-6.3 7.6L0 8Z"/><path fill="#6b7ae0" d="M0 -8.8L0 8L6.3 7.6L13 4.6L15.1 -1.7L8.4 -7.6Z"/><path fill="#1f1c1a" d="M-1.7 -10.5L-1.9 -9.6L-2.6 -8.9L-3.6 -8.6L-4.5 -8.9L-5.2 -9.6L-5.5 -10.5L-5.2 -11.4L-4.5 -12.1L-3.6 -12.4L-2.6 -12.1L-1.9 -11.4Z"/><path fill="#1f1c1a" d="M5.5 -10.5L5.2 -9.6L4.5 -8.9L3.6 -8.6L2.6 -8.9L1.9 -9.6L1.7 -10.5L1.9 -11.4L2.6 -12.1L3.6 -12.4L4.5 -12.1L5.2 -11.4Z"/></symbol><symbol id="crane" viewBox="-23 -23 46 46"><path fill="#298393" d="M-2.5 4.2L-20.6 -10.1L-18.1 -10.5L-0.4 2.1Z"/><path fill="#33a3b8" d="M3.4 4.6L16.4 -12.2L18.5 -11.3L6.3 6.3Z"/><path fill="#298393" d="M16.4 -12.2L20.6 -8.8L18.9 -8L17.6 -10.5Z"/><path fill="#33a3b8" d="M-10.5 4.2L0 0.4L10.5 4.2L0 10.5Z"/><path fill="#52b1c2" d="M-3.4 2.5L3.8 -20.6L6.3 2.9Z"/><path fill="#298393" d="M0 10.5L-10.5 4.2L0 5.9Z"/></symbol><symbol id="cup" viewBox="-23 -23 46 46"><path fill="#04107e" d="M-11.8 -10.5L18.1 -10.5L10.5 19.7L-4.2 19.7Z"/><path fill="#05149e" d="M-9.2 -8L15.5 -8L8.8 17.6L-2.5 17.6Z"/><path fill="#04107e" d="M-11.8 -10.5L-5 -18.5L11.3 -18.5L18.1 -10.5L10.5 -5.5L-4.2 -5.5Z"/><path fill="#2b38ad" d="M-8.4 -10.9L-3.4 -16.4L9.7 -16.4L14.7 -10.9L9.2 -7.6L-2.9 -7.6Z"/><path fill="#04107e" d="M-4.2 -18.9L-20.6 -10.9L-19.7 -4.2L-10.5 -8.4Z"/><path fill="#2b38ad" d="M-6.3 -16L-18.5 -10.1L-18.1 -7.1L-10.5 -10.5Z"/><path fill="#2b38ad" d="M-7.4 3L-1.1 -0.4L0.2 2L-6.1 5.4Z"/><path fill="#2b38ad" d="M0.2 -0.4L6.5 3L5.2 5.4L-1.1 2Z"/><path fill="#2b38ad" d="M5.3 3L12 -0.4L13.2 2.1L6.5 5.4Z"/></symbol><symbol id="fan" viewBox="-23 -23 46 46"><path fill="#add63d" d="M0 13.9L-20.8 2.8L-17.9 -1.4Z"/><path fill="#badc5a" d="M0 13.9L-17.9 -1.4L-14.2 -4.9Z"/><path fill="#add63d" d="M0 13.9L-14.2 -4.9L-9.9 -7.5Z"/><path fill="#badc5a" d="M0 13.9L-9.9 -7.5L-5.1 -9.1Z"/><path fill="#add63d" d="M0 13.9L-5.1 -9.1L0 -9.7Z"/><path fill="#badc5a" d="M0 13.9L0 -9.7L5.1 -9.1Z"/><path fill="#add63d" d="M0 13.9L5.1 -9.1L9.9 -7.5Z"/><path fill="#badc5a" d="M0 13.9L9.9 -7.5L14.2 -4.9Z"/><path fill="#add63d" d="M0 13.9L14.2 -4.9L17.9 -1.4Z"/><path fill="#badc5a" d="M0 13.9L17.9 -1.4L20.8 2.8Z"/><path fill="#8bab31" d="M2.9 13.9L2.5 15.3L1.5 16.4L0 16.8L-1.5 16.4L-2.5 15.3L-2.9 13.9L-2.5 12.4L-1.5 11.3L-0 10.9L1.5 11.3L2.5 12.4Z"/><path fill="#1f1c1a" d="M1.3 13.9L1.1 14.5L0.6 15L0 15.1L-0.6 15L-1.1 14.5L-1.3 13.9L-1.1 13.2L-0.6 12.8L-0 12.6L0.6 12.8L1.1 13.2Z"/></symbol><symbol id="fish" viewBox="-23 -23 46 46"><path fill="#bc668f" d="M-8.4 0.8L-20.6 -11.8L-16.4 0.8L-20.6 13Z"/><path fill="#bc668f" d="M7.1 -8L-1.7 -15.5L-5.9 -5.5Z"/><path fill="#ee93be" d="M20.6 0.8L13 -7.1L2.9 -9.7L-10.5 0.8Z"/><path fill="#eb80b3" d="M20.6 0.8L-10.5 0.8L1.7 8.8L12.6 6.3Z"/><path fill="#1f1c1a" d="M13.9 -2.1L13.6 -1.1L12.8 -0.3L11.8 0L10.7 -0.3L9.9 -1.1L9.7 -2.1L9.9 -3.2L10.7 -3.9L11.8 -4.2L12.8 -3.9L13.6 -3.2Z"/></symbol><symbol id="fox" viewBox="-23 -23 46 46"><path fill="#750000" d="M-19.3 -21L-2.5 -8.8L-17.6 0Z"/><path fill="#5e0000" d="M-16.4 -15.1L-8.4 -8.8L-15.5 -4.2Z"/><path fill="#750000" d="M19.3 -21L2.5 -8.8L17.6 0Z"/><path fill="#5e0000" d="M16.4 -15.1L8.4 -8.8L15.5 -4.2Z"/><path fill="#750000" d="M-17.6 -2.9L-4.6 -9.7L4.6 -9.7L17.6 -2.9L0 20.2Z"/><path fill="#8a2626" d="M-17.6 -2.9L-4.2 6.3L0 20.2Z"/><path fill="#8a2626" d="M17.6 -2.9L4.2 6.3L0 20.2Z"/><path fill="#5e0000" d="M-3.6 15.1L3.6 15.1L0 20.2Z"/></symbol><symbol id="frog" viewBox="-23 -23 46 46"><path fill="#70995c" d="M-10.5 8.2L-21 17L-5.2 15.8Z"/><path fill="#70995c" d="M10.5 8.2L21 17L5.2 15.8Z"/><path fill="#9dc988" d="M0 -4.4L-9.7 -4.4L-16.4 4.4L-13 16.2L0 16.2Z"/><path fill="#8cbf73" d="M0 -4.4L0 16.2L13 16.2L16.4 4.4L9.7 -4.4Z"/><path fill="#9dc988" d="M-3.2 -5.7L-3.9 -2.8L-6 -0.7L-8.8 0L-11.7 -0.7L-13.7 -2.8L-14.5 -5.7L-13.7 -8.5L-11.7 -10.6L-8.8 -11.3L-6 -10.6L-3.9 -8.5Z"/><path fill="#8cbf73" d="M14.5 -5.7L13.7 -2.8L11.7 -0.7L8.8 0L6 -0.7L3.9 -2.8L3.2 -5.7L3.9 -8.5L6 -10.6L8.8 -11.3L11.7 -10.6L13.7 -8.5Z"/><path fill="#1f1c1a" d="M-6.3 -6.1L-6.6 -5L-7.3 -4.3L-8.4 -4L-9.4 -4.3L-10.2 -5L-10.5 -6.1L-10.2 -7.1L-9.4 -7.9L-8.4 -8.2L-7.3 -7.9L-6.6 -7.1Z"/><path fill="#1f1c1a" d="M10.5 -6.1L10.2 -5L9.4 -4.3L8.4 -4L7.3 -4.3L6.6 -5L6.3 -6.1L6.6 -7.1L7.3 -7.9L8.4 -8.2L9.4 -7.9L10.2 -7.1Z"/></symbol><symbol id="kite" viewBox="-23 -23 46 46"><path fill="#af2d39" d="M0 8.8L2.1 11.8L5.5 13.9L7.6 16.8L6.3 17.6L4.2 15.1L0.8 13L-1.3 10.1Z"/><path fill="#af2d39" d="M0.4 12.6L4.2 10.9L4.2 14.7Z"/><path fill="#af2d39" d="M0.4 12.6L-2.9 15.1L-2.5 11.3Z"/><path fill="#af2d39" d="M6.3 17.6L10.1 16.4L9.7 20.2Z"/><path fill="#af2d39" d="M6.3 17.6L3.4 20.6L2.5 16.8Z"/><path fill="#e15663" d="M0 -20.2L-13 -8L0 9.7Z"/><path fill="#db3847" d="M0 -20.2L0 9.7L13 -8Z"/><path fill="#af2d39" d="M-13 -8.4L13 -8.4L13 -7.3L-13 -7.3Z"/></symbol><symbol id="lantern" viewBox="-23 -23 46 46"><path fill="#c04e25" d="M-18.1 15.1L18.1 15.1L18.1 18.9L-18.1 18.9Z"/><path fill="#f0612e" d="M-8.4 -13.9L8.4 -13.9L8.4 15.5L-8.4 15.5Z"/><path fill="#f2794d" d="M-5 -6.3L5 -6.3L5 10.5L-5 10.5Z"/><path fill="#f0612e" d="M-0.4 -6.3L0.4 -6.3L0.4 10.5L-0.4 10.5Z"/><path fill="#c04e25" d="M-8.4 -18.9L8.4 -18.9L20.2 -9.7L-20.2 -9.7Z"/><path fill="#f2794d" d="M-8.4 -18.9L8.4 -18.9L8.4 -17.6L-8.4 -17.6Z"/></symbol><symbol id="lily" viewBox="-23 -23 46 46"><path fill="#5fad86" d="M0 1.3L0 19.3L-4.3 18.8L-8.3 17.3L-11.8 14.9L-14.7 11.7L-16.8 7.9L-17.9 3.8L-18 -0.5L-17 -4.7L-15.1 -8.6L-12.4 -11.9L-8.9 -14.4L-5 -16.1Z"/><path fill="#429e70" d="M0 1.3L5 -16.1L8.9 -14.4L12.4 -11.9L15.1 -8.6L17 -4.7L18 -0.5L17.9 3.8L16.8 7.9L14.7 11.7L11.8 14.9L8.3 17.3L4.3 18.8L0 19.3Z"/><path fill="#357e5a" d="M-0.5 0.7L-10.6 10.2L0.5 1.8Z"/><path fill="#357e5a" d="M0.3 0.6L-12.6 -4.6L-0.3 1.9Z"/><path fill="#357e5a" d="M0.3 1.9L12.6 -4.6L-0.3 0.6Z"/><path fill="#357e5a" d="M-0.5 1.8L10.6 10.2L0.5 0.7Z"/><path fill="#357e5a" d="M-0.8 1.3L-0 17.6L0.8 1.3Z"/></symbol><symbol id="moth" viewBox="-23 -23 46 46"><path fill="#c2adf2" d="M-1.7 13.4L-10.5 14.7L-15.5 8L-12.6 2.1L-1.7 0.8Z"/><path fill="#c2adf2" d="M1.7 0.8L12.6 2.1L15.5 8L10.5 14.7L1.7 13.4Z"/><path fill="#b89ef0" d="M-1.7 2.9L-10.5 1.3L-16.8 -2.5L-20.2 -17.2L-1.7 -10.5Z"/><path fill="#b89ef0" d="M1.7 -10.5L20.2 -17.2L16.8 -2.5L10.5 1.3L1.7 2.9Z"/><path fill="#937ec0" d="M-2.1 -11.8L2.1 -11.8L2.7 13.9L0 18.1L-2.7 13.9Z"/><path fill="#1f1c1a" d="M-6.9 -20.6L-8.4 -19.7L-1.9 -11.8L-0.4 -11.3Z"/><path fill="#1f1c1a" d="M0.4 -11.3L1.9 -11.8L8.4 -19.7L6.9 -20.6Z"/></symbol><symbol id="pinwheel" viewBox="-23 -23 46 46"><path fill="#fa991f" d="M0 0L0 -20.6L13 -13Z"/><path fill="#fba840" d="M0 0L13 -13L6.3 -2.5Z"/><path fill="#fa991f" d="M0 0L20.6 0L13 13Z"/><path fill="#fba840" d="M0 0L13 13L2.5 6.3Z"/><path fill="#fa991f" d="M0 0L0 20.6L-13 13Z"/><path fill="#fba840" d="M0 0L-13 13L-6.3 2.5Z"/><path fill="#fa991f" d="M0 0L-20.6 0L-13 -13Z"/><path fill="#fba840" d="M0 0L-13 -13L-2.5 -6.3Z"/><path fill="#c87a18" d="M3.4 0L2.9 1.7L1.7 2.9L0 3.4L-1.7 2.9L-2.9 1.7L-3.4 0L-2.9 -1.7L-1.7 -2.9L-0 -3.4L1.7 -2.9L2.9 -1.7Z"/><path fill="#1f1c1a" d="M1.5 0L1.3 0.7L0.7 1.3L0 1.5L-0.7 1.3L-1.3 0.7L-1.5 0L-1.3 -0.7L-0.7 -1.3L-0 -1.5L0.7 -1.3L1.3 -0.7Z"/></symbol><symbol id="plane" viewBox="-23 -23 46 46"><path fill="#f4d47d" d="M13.5 -15.1L-21.6 -0.1L-4.6 6.5Z"/><path fill="#f2cc66" d="M13.5 -15.1L-4.6 6.5L4.8 22Z"/><path fill="#c2a352" d="M13.5 -15.1L-6 5.8L-8.9 11.6L-3.7 7.7Z"/></symbol><symbol id="sled" viewBox="-23 -23 46 46"><path fill="#9b2552" d="M-13 8.8L18.9 8.8L18.9 11.8L-13.9 11.8L-17.2 7.1L-15.1 6.3Z"/><path fill="#c22e66" d="M-10.5 2.1L18.9 2.1L18.9 8.8L-10.5 8.8Z"/><path fill="#cb4d7d" d="M-10.5 2.1L18.9 2.1L18.9 4.2L-10.5 4.2Z"/><path fill="#c22e66" d="M-10.5 7.6L-13.8 7L-16.7 5.3L-18.9 2.7L-20 -0.4L-20 -3.8L-18.9 -6.9L-16.7 -9.5L-13.8 -11.2L-10.5 -11.8L-7.2 -11.2L-8.3 -8L-10.5 -8.4L-12.7 -8L-14.5 -6.9L-16 -5.2L-16.7 -3.2L-16.7 -1L-16 1.1L-14.5 2.7L-12.7 3.8L-10.5 4.2Z"/><path fill="#9b2552" d="M-7.2 -11.2L-5.2 -10.2L-3.5 -8.7L-2.1 -6.9L-5 -5.2L-5.9 -6.4L-7 -7.4L-8.3 -8Z"/></symbol><symbol id="snapper" viewBox="-23 -23 46 46"><path fill="#7e21c4" d="M6.3 -3.4L18.1 -15.1L20.6 -4.2L13 2.1Z"/><path fill="#7e21c4" d="M6.3 3.4L20.6 4.2L18.1 16L10.5 13Z"/><path fill="#ad49f6" d="M8.4 -2.9L17.2 -11.8L18.5 -4.6L12.6 0Z"/><path fill="#ad49f6" d="M8.8 5L18.5 5.9L16.8 13L11.3 11.3Z"/><path fill="#7e21c4" d="M10.5 0.4L-20.6 -13L-6.3 -19.3L8.8 -13.9Z"/><path fill="#7e21c4" d="M10.5 0.4L-20.6 10.5L-7.6 18.1L8.4 13Z"/><path fill="#9e29f5" d="M8.4 -2.9L-15.1 -13L-5.5 -16.8L7.1 -12.2Z"/><path fill="#9e29f5" d="M8.4 2.9L-14.7 10.5L-6.7 15.5L6.7 10.9Z"/><path fill="#ad49f6" d="M8.8 0L-16.8 -11.3L2.5 -1.3Z"/><path fill="#ad49f6" d="M8.8 0.4L-16.8 9.2L2.5 1.3Z"/></symbol><symbol id="snowflake" viewBox="-23 -23 46 46"><path fill="#72a7c6" d="M-1.8 -0L-1.8 -19.7L1.8 -19.7L1.8 0Z"/><path fill="#72a7c6" d="M-0.9 -1.5L16.2 -11.4L18 -8.3L0.9 1.5Z"/><path fill="#72a7c6" d="M0.9 -1.5L18 8.3L16.2 11.4L-0.9 1.5Z"/><path fill="#72a7c6" d="M1.8 -0L1.8 19.7L-1.8 19.7L-1.8 0Z"/><path fill="#72a7c6" d="M0.9 1.5L-16.2 11.4L-18 8.3L-0.9 -1.5Z"/><path fill="#72a7c6" d="M-0.9 1.5L-18 -8.3L-16.2 -11.4L0.9 -1.5Z"/><path fill="#72a7c6" d="M-1 -10L-5.4 -15.2L-3.3 -16.9L1 -11.8Z"/><path fill="#72a7c6" d="M-1 -11.8L3.3 -16.9L5.4 -15.2L1 -10Z"/><path fill="#72a7c6" d="M8.2 -5.9L10.5 -12.2L13 -11.3L10.7 -5Z"/><path fill="#72a7c6" d="M9.7 -6.8L16.3 -5.6L15.8 -2.9L9.2 -4.1Z"/><path fill="#72a7c6" d="M9.2 4.1L15.8 2.9L16.3 5.6L9.7 6.8Z"/><path fill="#72a7c6" d="M10.7 5L13 11.3L10.5 12.2L8.2 5.9Z"/><path fill="#72a7c6" d="M1 10L5.4 15.2L3.3 16.9L-1 11.8Z"/><path fill="#72a7c6" d="M1 11.8L-3.3 16.9L-5.4 15.2L-1 10Z"/><path fill="#72a7c6" d="M-8.2 5.9L-10.5 12.2L-13 11.3L-10.7 5Z"/><path fill="#72a7c6" d="M-9.7 6.8L-16.3 5.6L-15.8 2.9L-9.2 4.1Z"/><path fill="#72a7c6" d="M-9.2 -4.1L-15.8 -2.9L-16.3 -5.6L-9.7 -6.8Z"/><path fill="#72a7c6" d="M-10.7 -5L-13 -11.3L-10.5 -12.2L-8.2 -5.9Z"/><path fill="#8fd1f7" d="M-0.9 -0L-0.9 -18.1L0.9 -18.1L0.9 0Z"/><path fill="#8fd1f7" d="M-0.5 -10.5L-4.1 -14.9L-3.2 -15.7L0.5 -11.3Z"/><path fill="#8fd1f7" d="M-0.5 -11.3L3.2 -15.7L4.1 -14.9L0.5 -10.5Z"/><path fill="#8fd1f7" d="M-0.5 -0.8L15.2 -9.8L16.1 -8.2L0.5 0.8Z"/><path fill="#8fd1f7" d="M8.9 -5.7L10.8 -11L12 -10.6L10 -5.2Z"/><path fill="#8fd1f7" d="M9.6 -6.1L15.2 -5.1L14.9 -3.9L9.3 -4.8Z"/><path fill="#8fd1f7" d="M0.5 -0.8L16.1 8.2L15.2 9.8L-0.5 0.8Z"/><path fill="#8fd1f7" d="M9.3 4.8L14.9 3.9L15.2 5.1L9.6 6.1Z"/><path fill="#8fd1f7" d="M10 5.2L12 10.6L10.8 11L8.9 5.7Z"/><path fill="#8fd1f7" d="M0.9 -0L0.9 18.1L-0.9 18.1L-0.9 0Z"/><path fill="#8fd1f7" d="M0.5 10.5L4.1 14.9L3.2 15.7L-0.5 11.3Z"/><path fill="#8fd1f7" d="M0.5 11.3L-3.2 15.7L-4.1 14.9L-0.5 10.5Z"/><path fill="#8fd1f7" d="M0.5 0.8L-15.2 9.8L-16.1 8.2L-0.5 -0.8Z"/><path fill="#8fd1f7" d="M-8.9 5.7L-10.8 11L-12 10.6L-10 5.2Z"/><path fill="#8fd1f7" d="M-9.6 6.1L-15.2 5.1L-14.9 3.9L-9.3 4.8Z"/><path fill="#8fd1f7" d="M-0.5 0.8L-16.1 -8.2L-15.2 -9.8L0.5 -0.8Z"/><path fill="#8fd1f7" d="M-9.3 -4.8L-14.9 -3.9L-15.2 -5.1L-9.6 -6.1Z"/><path fill="#8fd1f7" d="M-10 -5.2L-12 -10.6L-10.8 -11L-8.9 -5.7Z"/><path fill="#72a7c6" d="M0 -5.5L4.7 -2.7L4.7 2.7L0 5.5L-4.7 2.7L-4.7 -2.7Z"/><path fill="#a0d8f8" d="M0 -4L3.5 -2L3.5 2L0 4L-3.5 2L-3.5 -2Z"/></symbol><symbol id="spring" viewBox="-23 -23 46 46"><path fill="#087ec4" d="M-19.3 13.9L19.3 13.9L17.6 18.9L-17.6 18.9Z"/><path fill="#2fadf6" d="M-15.5 13.9L10.5 13.9L15.5 8.8L-10.5 8.8Z"/><path fill="#0a9ef5" d="M-13.9 13.2L8.8 13.2L13.9 9.4L-8.8 9.4Z"/><path fill="#087ec4" d="M-10.5 8.8L15.5 8.8L10.5 3.8L-15.5 3.8Z"/><path fill="#0a9ef5" d="M-8.8 8.2L13.9 8.2L8.8 4.4L-13.9 4.4Z"/><path fill="#2fadf6" d="M-15.5 3.8L10.5 3.8L15.5 -1.3L-10.5 -1.3Z"/><path fill="#0a9ef5" d="M-13.9 3.2L8.8 3.2L13.9 -0.6L-8.8 -0.6Z"/><path fill="#087ec4" d="M-10.5 -1.3L15.5 -1.3L10.5 -6.3L-15.5 -6.3Z"/><path fill="#0a9ef5" d="M-8.8 -1.9L13.9 -1.9L8.8 -5.7L-13.9 -5.7Z"/><path fill="#2fadf6" d="M-15.5 -6.3L10.5 -6.3L15.5 -11.3L-10.5 -11.3Z"/><path fill="#0a9ef5" d="M-13.9 -6.9L8.8 -6.9L13.9 -10.7L-8.8 -10.7Z"/><path fill="#087ec4" d="M-16 -11.3L16 -11.3L18.1 -17.2L-13.9 -17.2Z"/><path fill="#2fadf6" d="M-14.3 -12.2L14.7 -12.2L16.4 -16.4L-12.6 -16.4Z"/></symbol><symbol id="stamp" viewBox="-23 -23 46 46"><path fill="#ccbe21" d="M-20.6 -1.3L20.6 -1.3L20.6 13L-20.6 13Z"/><path fill="#ffed29" d="M-18.9 1.7L18.9 1.7L18.9 11.3L-18.9 11.3Z"/><path fill="#ccbe21" d="M-20.6 -1.3L-15.5 -6.3L15.5 -6.3L20.6 -1.3Z"/><path fill="#fff049" d="M-18.1 -1.7L-14.7 -5L14.7 -5L18.1 -1.7Z"/><path fill="#ccbe21" d="M-6.3 -3.8L6.3 -3.8L6.3 -14.7L-6.3 -14.7Z"/><path fill="#ffed29" d="M-4.6 -4.6L4.6 -4.6L4.6 -13L-4.6 -13Z"/><path fill="#fff049" d="M-6.3 -14.7L-4.2 -17.6L4.2 -17.6L6.3 -14.7Z"/><path fill="#ccbe21" d="M-18.9 13L18.9 13L18.9 14.7L-18.9 14.7Z"/></symbol><symbol id="star" viewBox="-23 -23 46 46"><path fill="#c48766" d="M0 -19.3L6.2 -7.2L19.6 -5.1L10 4.5L12.1 17.9L0 11.8L-12.1 17.9L-10 4.5L-19.6 -5.1L-6.2 -7.2Z"/><path fill="#f5a880" d="M0 -16.4L5.3 -6L16.8 -4.2L8.6 4.1L10.4 15.5L0 10.3L-10.4 15.5L-8.6 4.1L-16.8 -4.2L-5.3 -6Z"/><path fill="#f6b593" d="M0 -5.9L2.2 -1.4L7.2 -0.7L3.6 2.8L4.4 7.8L0 5.5L-4.4 7.8L-3.6 2.8L-7.2 -0.7L-2.2 -1.4Z"/></symbol><symbol id="tendril" viewBox="-23 -23 46 46"><path fill="#189710" d="M-20 13.6L20 13.6L20 20L-20 20Z"/><path fill="#189710" d="M13.6 20L13.6 -20L20 -20L20 20Z"/><path fill="#189710" d="M20 -13.6L-20 -13.6L-20 -20L20 -20Z"/><path fill="#189710" d="M-13.6 -20L-13.6 8.6L-20 8.6L-20 -20Z"/><path fill="#189710" d="M-20 2.3L8.6 2.3L8.6 8.6L-20 8.6Z"/><path fill="#189710" d="M2.3 8.6L2.3 -9L8.6 -9L8.6 8.6Z"/><path fill="#189710" d="M8.6 -2.7L-7.8 -2.7L-7.8 -9L8.6 -9Z"/><path fill="#1fbd14" d="M-18.7 14.9L18.7 14.9L18.7 18.7L-18.7 18.7Z"/><path fill="#40c738" d="M14.9 18.7L14.9 -18.7L18.7 -18.7L18.7 18.7Z"/><path fill="#1fbd14" d="M18.7 -14.9L-18.7 -14.9L-18.7 -18.7L18.7 -18.7Z"/><path fill="#40c738" d="M-14.9 -18.7L-14.9 7.3L-18.7 7.3L-18.7 -18.7Z"/><path fill="#1fbd14" d="M-18.7 3.6L7.3 3.6L7.3 7.3L-18.7 7.3Z"/><path fill="#40c738" d="M3.6 7.3L3.6 -7.8L7.3 -7.8L7.3 7.3Z"/><path fill="#1fbd14" d="M7.3 -4L-6.5 -4L-6.5 -7.8L7.3 -7.8Z"/></symbol><symbol id="top" viewBox="-23 -23 46 46"><path fill="#6b421a" d="M-21 -5L0 1.7L0 21Z"/><path fill="#563514" d="M21 -5L0 1.7L0 21Z"/><path fill="#815f3c" d="M-21 -5L0 -11.8L21 -5L0 1.7Z"/><path fill="#6b421a" d="M-2.9 -19.7L2.9 -21L2.9 -4.2L-2.9 -4.2Z"/></symbol><symbol id="tortoise" viewBox="-23 -23 46 46"><path fill="#374e00" d="M-15.5 6.3L-5.5 6.3L-7.1 15.1L-14.3 15.1Z"/><path fill="#374e00" d="M4.2 6.3L13.4 6.3L12.6 15.1L5.5 15.1Z"/><path fill="#617926" d="M10.5 6.3L13 -3.8L18.1 -8.4L21 -5L20.6 -0.4L16 6.3Z"/><path fill="#456100" d="M-21 7.6L-15.1 -5L-6.3 -11.8L2.9 -11.8L10.9 -5L15.5 7.6Z"/><path fill="#617926" d="M-6.3 -11.8L2.9 -11.8L6.3 0.4L-9.7 0.4Z"/><path fill="#374e00" d="M-9.7 0.4L6.3 0.4L8.4 7.6L-12.2 7.6Z"/></symbol></svg>
+<header class="bar" id="top">
+  <a class="brand" href="#top"><img src="logo.svg" alt="" width="34" height="34">Kpstn Studios</a>
+  <nav aria-label="Page">
+    <button class="motion" type="button" hidden>Pause clips</button>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+<main>
+  <h1>Six games and a document scanner, made for Android</h1>
+  <ul class="shelf" id="apps" aria-label="Our apps">
+    <li class="box paper open">
+      <button class="spine" type="button" aria-expanded="true" aria-controls="cover-paper">
+        <img src="assets/papertown-icon.webp" alt="" width="48" height="48">
+        <span class="nm">Paper Town</span>
+        <span class="kd">Origami adventure</span>
+      </button>
+      <a class="get" data-app="com.kpstnstudios.papertown" href="https://play.google.com/store/apps/details?id=com.kpstnstudios.papertown&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio">Get<span class="vh"> Paper Town on Google Play</span></a>
+      <div class="cover" id="cover-paper">
+        <video class="clip" muted loop playsinline preload="none" width="864" height="540" poster="assets/clips/paper-folds.webp" data-src="assets/clips/paper-folds.mp4" aria-label="Paper Town: a flat sheet folds into a boat, a crane, a fox and a lantern"></video>
+        <div class="say">
+          <p>A paper letter that folds into 27 shapes on its way to the post box.</p>
+          <div class="acts"><a class="go" data-app="com.kpstnstudios.papertown" href="https://play.google.com/store/apps/details?id=com.kpstnstudios.papertown&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio">Get it on Google Play</a><a class="more" href="#paper-town">More</a></div>
+        </div>
+      </div>
+    </li>
+    <li class="box tiffin">
+      <button class="spine" type="button" aria-expanded="false" aria-controls="cover-tiffin">
+        <img src="assets/tiffinstack-icon.webp" alt="" width="48" height="48">
+        <span class="nm"><i>Tiffin</i> Stack</span>
+        <span class="kd">Food sort puzzle</span>
+      </button>
+      <a class="get" data-app="com.kpstnstudios.tiffinstack" href="https://play.google.com/store/apps/details?id=com.kpstnstudios.tiffinstack&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio">Get<span class="vh"> Tiffin Stack on Google Play</span></a>
+      <div class="cover" id="cover-tiffin">
+        <video class="clip" muted loop playsinline preload="none" width="960" height="568" poster="assets/clips/tiffin-board.webp" data-src="assets/clips/tiffin-board.mp4" aria-label="Tiffin Stack: a lunch box is lifted, dropped and served"></video>
+        <div class="say">
+          <p>Sort the lunch boxes into the order each customer asked for.</p>
+          <div class="acts"><a class="go" data-app="com.kpstnstudios.tiffinstack" href="https://play.google.com/store/apps/details?id=com.kpstnstudios.tiffinstack&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio">Get it on Google Play</a><a class="more" href="#tiffin-stack">More</a></div>
+        </div>
+      </div>
+    </li>
+    <li class="box gear">
+      <button class="spine" type="button" aria-expanded="false" aria-controls="cover-gear">
+        <img src="assets/lowgear-icon.webp" alt="" width="48" height="48">
+        <span class="nm">Low Gear</span>
+        <span class="kd">Truck driving game</span>
+      </button>
+      <a class="get" data-app="com.manpreetgugga.lowgear" href="https://play.google.com/store/apps/details?id=com.manpreetgugga.lowgear&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio">Get<span class="vh"> Low Gear on Google Play</span></a>
+      <div class="cover" id="cover-gear">
+        <video class="clip" muted loop playsinline preload="none" width="1080" height="464" poster="assets/clips/low-gear.webp" data-src="assets/clips/low-gear.mp4" aria-label="Low Gear: a loaded truck on three roads"></video>
+        <div class="say">
+          <p>Hold to brake, let go to roll, and keep the parcels on the truck.</p>
+          <div class="acts"><a class="go" data-app="com.manpreetgugga.lowgear" href="https://play.google.com/store/apps/details?id=com.manpreetgugga.lowgear&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio">Get it on Google Play</a><a class="more" href="#low-gear">More</a></div>
+        </div>
+      </div>
+    </li>
+    <li class="box boom">
+      <button class="spine" type="button" aria-expanded="false" aria-controls="cover-boom">
+        <img src="assets/boomlets-icon.webp" alt="" width="48" height="48">
+        <span class="nm">Boomlets</span>
+        <span class="kd">Pod blast puzzle game</span>
+      </button>
+      <a class="get" data-app="com.manpreetgugga.boomlets" href="https://play.google.com/store/apps/details?id=com.manpreetgugga.boomlets&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio">Get<span class="vh"> Boomlets on Google Play</span></a>
+      <div class="cover" id="cover-boom">
+        <video class="clip" muted loop playsinline preload="none" width="960" height="540" poster="assets/clips/boomlets.webp" data-src="assets/clips/boomlets.mp4" aria-label="Boomlets: Pip drops pods and clears the board"></video>
+        <div class="say">
+          <p>Drop a fizzy pod, step back, and watch the crates go.</p>
+          <div class="acts"><a class="go" data-app="com.manpreetgugga.boomlets" href="https://play.google.com/store/apps/details?id=com.manpreetgugga.boomlets&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio">Get it on Google Play</a><a class="more" href="#boomlets">More</a></div>
+        </div>
+      </div>
+    </li>
+    <li class="box courier">
+      <button class="spine" type="button" aria-expanded="false" aria-controls="cover-courier">
+        <img src="assets/tinycourier-icon.webp" alt="" width="48" height="48">
+        <span class="nm">Tiny Courier</span>
+        <span class="kd">Relaxing 3D puzzle game</span>
+      </button>
+      <a class="get" data-app="com.manpreetgugga.tinycourier" href="https://play.google.com/store/apps/details?id=com.manpreetgugga.tinycourier&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio">Get<span class="vh"> Tiny Courier on Google Play</span></a>
+      <div class="cover" id="cover-courier">
+        <video class="clip" muted loop playsinline preload="none" width="788" height="540" poster="assets/clips/courier-walk.webp" data-src="assets/clips/courier-walk.mp4" aria-label="Tiny Courier: the mailbox walks through seven worlds"></video>
+        <div class="say">
+          <p>A walking mailbox, clay islands that turn, and no timers.</p>
+          <div class="acts"><a class="go" data-app="com.manpreetgugga.tinycourier" href="https://play.google.com/store/apps/details?id=com.manpreetgugga.tinycourier&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio">Get it on Google Play</a><a class="more" href="#tiny-courier">More</a></div>
+        </div>
+      </div>
+    </li>
+    <li class="box scan">
+      <button class="spine" type="button" aria-expanded="false" aria-controls="cover-scan">
+        <img src="assets/scanaria-icon.webp" alt="" width="48" height="48">
+        <span class="nm">Scanaria</span>
+        <span class="kd">OCR and document scanner</span>
+      </button>
+      <a class="get" data-app="com.manpreet.fileocr" href="https://play.google.com/store/apps/details?id=com.manpreet.fileocr&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio">Get<span class="vh"> Scanaria on Google Play</span></a>
+      <div class="cover" id="cover-scan">
+        <video class="clip" muted loop playsinline preload="none" width="830" height="490" poster="assets/clips/scanaria-live.webp" data-src="assets/clips/scanaria-live.mp4" aria-label="Scanaria: a Spanish menu translated through the camera"></video>
+        <div class="say">
+          <p>Point the camera at a menu and read it in your language.</p>
+          <div class="acts"><a class="go" data-app="com.manpreet.fileocr" href="https://play.google.com/store/apps/details?id=com.manpreet.fileocr&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio">Get it on Google Play</a><a class="more" href="#scanaria">More</a></div>
+        </div>
+      </div>
+    </li>
+    <li class="box paddle">
+      <button class="spine" type="button" aria-expanded="false" aria-controls="cover-paddle">
+        <img src="assets/nopaddle-icon.webp" alt="" width="48" height="48">
+        <span class="nm">No <i>Paddle</i></span>
+        <span class="kd">Sailing boat game</span>
+      </button>
+      <a class="get" data-app="io.github.manpreetgugga.boatify" href="https://play.google.com/store/apps/details?id=io.github.manpreetgugga.boatify&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio">Get<span class="vh"> No Paddle on Google Play</span></a>
+      <div class="cover" id="cover-paddle">
+        <video class="clip" muted loop playsinline preload="none" width="960" height="540" poster="assets/clips/no-paddle.webp" data-src="assets/clips/no-paddle.mp4" aria-label="No Paddle: outsailing a pirate brig, sailing past ice"></video>
+        <div class="say">
+          <p>Your oar is gone. Read the wind and sail home.</p>
+          <div class="acts"><a class="go" data-app="io.github.manpreetgugga.boatify" href="https://play.google.com/store/apps/details?id=io.github.manpreetgugga.boatify&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio">Get it on Google Play</a><a class="more" href="#no-paddle">More</a></div>
+        </div>
+      </div>
+    </li>
+  </ul>
 
-  <div class="bar">
-    <a class="brand" href="#top" aria-label="Kpstn Studios"><img src="logo.svg" alt="" width="30" height="30">KPSTN STUDIOS</a>
-    <nav class="nav" aria-label="Sections">
-      <a href="#apps">Apps</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </div>
+  <section class="sec paper" id="paper-town">
+    <div class="in lead">
+      <div class="txt">
+        <h2 class="nm card">Paper Town</h2>
+        <p class="kick">A 3D origami adventure</p>
+        <p>A letter has to reach the post box, and it is made of paper. Fold it into a frog to jump, a boat to cross a canal or a plane to glide over a gap, and refold it at any moment to get through a pop-up book of paper worlds.</p>
+        <ul class="facts"><li>37 levels</li><li>9 worlds</li><li>222 stars</li><li>Plays offline</li></ul>
+        <p class="acts"><a class="go" data-app="com.kpstnstudios.papertown" href="https://play.google.com/store/apps/details?id=com.kpstnstudios.papertown&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio">Get it on Google Play</a></p><p class="also"><a href="paper-town/">More about Paper Town</a><a href="paper-town/privacy/">Privacy policy</a></p>
+      </div>
+      <div class="screen"><video class="clip" muted loop playsinline preload="none" width="960" height="540" poster="assets/clips/paper-worlds.webp" data-src="assets/clips/paper-worlds.mp4" aria-label="Paper Town: a few seconds from each paper world"></video></div>
+    </div>
+    <div class="in">
+      <p class="cap">All 27 shapes, three from each world</p>
+      <ul class="worlds"><li><h3>Paper Town</h3><ul><li><svg aria-hidden="true"><use href="#frog"/></svg>Frog</li><li><svg aria-hidden="true"><use href="#boat"/></svg>Boat</li><li><svg aria-hidden="true"><use href="#plane"/></svg>Plane</li></ul></li><li><h3>Tide Market</h3><ul><li><svg aria-hidden="true"><use href="#fish"/></svg>Fish</li><li><svg aria-hidden="true"><use href="#crab"/></svg>Crab</li><li><svg aria-hidden="true"><use href="#lily"/></svg>Lily Pad</li></ul></li><li><h3>Windy Peaks</h3><ul><li><svg aria-hidden="true"><use href="#kite"/></svg>Kite</li><li><svg aria-hidden="true"><use href="#crane"/></svg>Crane</li><li><svg aria-hidden="true"><use href="#pinwheel"/></svg>Pinwheel</li></ul></li><li><h3>Lantern Night</h3><ul><li><svg aria-hidden="true"><use href="#lantern"/></svg>Lantern</li><li><svg aria-hidden="true"><use href="#moth"/></svg>Moth</li><li><svg aria-hidden="true"><use href="#fan"/></svg>Fan</li></ul></li><li><h3>Winter Card</h3><ul><li><svg aria-hidden="true"><use href="#snowflake"/></svg>Snowflake</li><li><svg aria-hidden="true"><use href="#sled"/></svg>Sled</li><li><svg aria-hidden="true"><use href="#star"/></svg>Star</li></ul></li><li><h3>The Print Shop</h3><ul><li><svg aria-hidden="true"><use href="#ball"/></svg>Ball</li><li><svg aria-hidden="true"><use href="#spring"/></svg>Spring</li><li><svg aria-hidden="true"><use href="#stamp"/></svg>Stamp</li></ul></li><li><h3>The Seed Packet</h3><ul><li><svg aria-hidden="true"><use href="#cup"/></svg>Cup</li><li><svg aria-hidden="true"><use href="#tendril"/></svg>Tendril</li><li><svg aria-hidden="true"><use href="#snapper"/></svg>Snapper</li></ul></li><li><h3>The Almanac</h3><ul><li><svg aria-hidden="true"><use href="#acrobat"/></svg>Acrobat</li><li><svg aria-hidden="true"><use href="#top"/></svg>Top</li><li><svg aria-hidden="true"><use href="#bookmark"/></svg>Bookmark</li></ul></li><li><h3>The Folded Map</h3><ul><li><svg aria-hidden="true"><use href="#fox"/></svg>Fox</li><li><svg aria-hidden="true"><use href="#arrow"/></svg>Arrow</li><li><svg aria-hidden="true"><use href="#tortoise"/></svg>Tortoise</li></ul></li></ul>
+    </div>
+  </section>
 
-  <header class="hero" id="top">
-    <h1>Games and apps for <em>Android</em>.</h1>
-    <p>An origami adventure, a food sort puzzle, a truck driving game, a pod-blasting puzzle game, a sailing boat game, a relaxing puzzle game and an OCR scanner app, all on Google&nbsp;Play.</p>
-    <ul class="quick" aria-label="Get our apps on Google Play">
-      <li>
-        <a class="q" data-app="com.kpstnstudios.papertown" href="https://play.google.com/store/apps/details?id=com.kpstnstudios.papertown&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio">
-          <img src="assets/papertown-icon.webp" alt="" width="52" height="52">
-          <span class="qt"><b>Paper Town</b><small>Origami adventure</small></span>
-          <span class="get">Get<span class="vh"> Paper Town on Google Play</span></span>
-        </a>
-      </li>
-      <li>
-        <a class="q" data-app="com.kpstnstudios.tiffinstack" href="https://play.google.com/store/apps/details?id=com.kpstnstudios.tiffinstack&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio">
-          <img src="assets/tiffinstack-icon.webp" alt="" width="52" height="52">
-          <span class="qt"><b>Tiffin Stack</b><small>Food sort puzzle</small></span>
-          <span class="get">Get<span class="vh"> Tiffin Stack on Google Play</span></span>
-        </a>
-      </li>
-      <li>
-        <a class="q" data-app="com.manpreetgugga.lowgear" href="https://play.google.com/store/apps/details?id=com.manpreetgugga.lowgear&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio">
-          <img src="assets/lowgear-icon.webp" alt="" width="52" height="52">
-          <span class="qt"><b>Low Gear</b><small>Truck driving game</small></span>
-          <span class="get">Get<span class="vh"> Low Gear on Google Play</span></span>
-        </a>
-      </li>
-      <li>
-        <a class="q" data-app="com.manpreetgugga.boomlets" href="https://play.google.com/store/apps/details?id=com.manpreetgugga.boomlets&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio">
-          <img src="assets/boomlets-icon.webp" alt="" width="52" height="52">
-          <span class="qt"><b>Boomlets</b><small>Pod blast puzzle game</small></span>
-          <span class="get">Get<span class="vh"> Boomlets on Google Play</span></span>
-        </a>
-      </li>
-      <li>
-        <a class="q" data-app="com.manpreetgugga.tinycourier" href="https://play.google.com/store/apps/details?id=com.manpreetgugga.tinycourier&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio">
-          <img src="assets/tinycourier-icon.webp" alt="" width="52" height="52">
-          <span class="qt"><b>Tiny Courier</b><small>Relaxing 3D puzzle game</small></span>
-          <span class="get">Get<span class="vh"> Tiny Courier on Google Play</span></span>
-        </a>
-      </li>
-      <li>
-        <a class="q" data-app="com.manpreet.fileocr" href="https://play.google.com/store/apps/details?id=com.manpreet.fileocr&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio">
-          <img src="assets/scanaria-icon.webp" alt="" width="52" height="52">
-          <span class="qt"><b>Scanaria</b><small>OCR &amp; document scanner</small></span>
-          <span class="get">Get<span class="vh"> Scanaria on Google Play</span></span>
-        </a>
-      </li>
-      <li>
-        <a class="q" data-app="io.github.manpreetgugga.boatify" href="https://play.google.com/store/apps/details?id=io.github.manpreetgugga.boatify&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio">
-          <img src="assets/nopaddle-icon.webp" alt="" width="52" height="52">
-          <span class="qt"><b>No Paddle</b><small>Sailing boat game</small></span>
-          <span class="get">Get<span class="vh"> No Paddle on Google Play</span></span>
-        </a>
-      </li>
+  <section class="sec tiffin" id="tiffin-stack">
+    <div class="in lead">
+      <div class="txt">
+        <h2 class="nm"><i>Tiffin</i> Stack</h2>
+        <p class="kick">A food sort puzzle</p>
+        <p>The night market is busy, and every customer wants a tiffin of steel lunch boxes stacked in a set order. Tap to lift a box, tap to drop it, and serve everyone before you run out of moves. No timers, and a fresh puzzle every day.</p>
+        <ul class="facts"><li>2000 levels</li><li>Daily puzzle</li><li>One-tap controls</li><li>Plays offline</li></ul>
+        <p class="acts"><a class="go" data-app="com.kpstnstudios.tiffinstack" href="https://play.google.com/store/apps/details?id=com.kpstnstudios.tiffinstack&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio">Get it on Google Play</a></p><p class="also"><a href="tiffin-stack/">More about Tiffin Stack</a><a href="tiffin-stack/privacy/">Privacy policy</a></p>
+      </div>
+      <div class="phones">
+        <img src="assets/art/tiffin-levels.webp" alt="The level list, with up to 3 stars on each level" width="432" height="768" loading="lazy">
+        <video class="clip" muted loop playsinline preload="none" width="540" height="960" poster="assets/clips/tiffin-phone.webp" data-src="assets/clips/tiffin-phone.mp4" aria-label="Tiffin Stack: lift a box, drop it, serve the order, earn three stars"></video>
+        <img src="assets/art/tiffin-daily.webp" alt="Today’s special, a fresh board every day" width="432" height="768" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="gear" id="low-gear">
+    <div class="roads">
+      <video class="clip" muted loop playsinline preload="none" width="1080" height="464" poster="assets/clips/low-gear.webp" data-src="assets/clips/low-gear.mp4" aria-label="Low Gear: the truck on Cliff Run, Ghat Run and Trail Run"></video>
+      <ul aria-label="Routes in the clip"><li>Cliff Run</li><li>Ghat Run</li><li>Trail Run</li></ul>
+    </div>
+    <div class="in lead">
+      <div class="txt">
+        <h2 class="nm">Low Gear</h2>
+        <p class="kick">A one-thumb truck driving game</p>
+        <ul class="facts"><li>60 levels</li><li>5 routes</li><li>180 stars</li><li>Plays offline</li></ul>
+      </div>
+      <div class="txt">
+        <p>Your delivery truck is loaded to the top and rolls on its own. Hold to brake, let go to roll. Take a bend too fast and parcels fly off the back; brake at the right moment and you roll into the yard with the whole load.</p>
+        <p class="acts"><a class="go" data-app="com.manpreetgugga.lowgear" href="https://play.google.com/store/apps/details?id=com.manpreetgugga.lowgear&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio">Get it on Google Play</a></p><p class="also"><a href="low-gear/">More about Low Gear</a><a href="https://manpreetgugga.github.io/lowgear/privacy.html">Privacy policy</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="boom" id="boomlets">
+    <div class="half">
+      <div class="txt">
+        <h2 class="nm">Boomlets</h2>
+        <p class="kick">A cozy 3D puzzle arcade game</p>
+        <p>Help Pip, a little sprout with a big fizz, clear 25 floating worlds. Drop a fizzy pod, step back and watch it pop in a plus-shaped blast that breaks crates, sets off other pods and sends critters packing.</p>
+        <ul class="facts"><li>150 levels</li><li>25 worlds</li><li>One-finger controls</li><li>Plays offline</li></ul>
+        <p class="acts"><a class="go" data-app="com.manpreetgugga.boomlets" href="https://play.google.com/store/apps/details?id=com.manpreetgugga.boomlets&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio">Get it on Google Play</a></p><p class="also"><a href="boomlets/">More about Boomlets</a><a href="https://manpreetgugga.github.io/boomlets/privacy.html">Privacy policy</a></p>
+      </div>
+      <video class="clip" muted loop playsinline preload="none" width="960" height="540" poster="assets/clips/boomlets.webp" data-src="assets/clips/boomlets.mp4" aria-label="Boomlets: Pip in four worlds, and the crab boss"></video>
+    </div>
+    <div class="in">
+      <p class="cap">Every world ends with a boss. Seven of the 25:</p>
+      <ul class="bosses"><li><img src="assets/art/boss-2.webp" alt="" width="316" height="222" loading="lazy">Captain Clawdia</li><li><img src="assets/art/boss-3.webp" alt="" width="222" height="258" loading="lazy">Baron Burrow</li><li><img src="assets/art/boss-4.webp" alt="" width="293" height="282" loading="lazy">Big Brrr</li><li><img src="assets/art/boss-11.webp" alt="" width="310" height="272" loading="lazy">King Gourdy</li><li><img src="assets/art/boss-15.webp" alt="" width="228" height="234" loading="lazy">Origami Dragon</li><li><img src="assets/art/boss-23.webp" alt="" width="185" height="300" loading="lazy">Season Stag</li><li><img src="assets/art/boss-25.webp" alt="" width="229" height="300" loading="lazy">Star Owl</li></ul>
+    </div>
+  </section>
+
+  <section class="courier" id="tiny-courier">
+    <div class="half flip">
+      <div class="txt">
+        <h2 class="nm">Tiny Courier</h2>
+        <p class="kick">A relaxing 3D puzzle game</p>
+        <p>A calm, cozy logic puzzle game for Android. A little walking mailbox has parcels to deliver: turn tiny floating clay islands, slide bridges, ride lifts and bring every parcel to its pad. No timers, no lives, no rush, and the puzzles play offline.</p>
+        <ul class="facts"><li>460 levels</li><li>7 worlds</li><li>Hints and undo</li><li>Colour-blind friendly</li></ul>
+        <p class="acts"><a class="go" data-app="com.manpreetgugga.tinycourier" href="https://play.google.com/store/apps/details?id=com.manpreetgugga.tinycourier&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio">Get it on Google Play</a></p><p class="also"><a href="tiny-courier/">More about Tiny Courier</a><a href="https://github.com/manpreetgugga/toolcourier/blob/main/PRIVACY.md">Privacy policy</a></p>
+      </div>
+      <video class="clip" muted loop playsinline preload="none" width="648" height="540" poster="assets/clips/courier-worlds.webp" data-src="assets/clips/courier-worlds.mp4" aria-label="Tiny Courier: one island from each of the seven worlds, turning"></video>
+    </div>
+  </section>
+
+  <section class="sec scan" id="scanaria">
+    <div class="in lead">
+      <div class="phone"><video class="clip" muted loop playsinline preload="none" width="506" height="720" poster="assets/clips/scanaria-phone.webp" data-src="assets/clips/scanaria-phone.mp4" aria-label="Scanaria: a Spanish menu turns into English as the camera reads it"></video></div>
+      <div class="txt">
+        <h2 class="nm">Scanaria</h2>
+        <p class="kick">OCR app and document scanner</p>
+        <p>Every scan tool in one Android app. Turn photos into text with on-device OCR, scan documents to searchable PDFs, translate a menu through your camera, ask your documents questions and edit PDFs. Text scanning works offline; translation and the AI assistant need a one-time download.</p>
+        <ul class="facts"><li>Image to text</li><li>Offline OCR</li><li>Scan to PDF</li><li>Photo translate</li><li>PDF editor</li><li>On-device AI</li></ul>
+        <p class="acts"><a class="go" data-app="com.manpreet.fileocr" href="https://play.google.com/store/apps/details?id=com.manpreet.fileocr&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio">Get it on Google Play</a></p><p class="also"><a href="scanaria/">More about Scanaria</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="paddle" id="no-paddle">
+    <div class="sea">
+      <video class="clip" muted loop playsinline preload="none" width="960" height="540" poster="assets/clips/no-paddle.webp" data-src="assets/clips/no-paddle.mp4" aria-label="No Paddle: outsailing a pirate brig, past an ice shelf, and through a storm"></video>
+      <div class="in"><h2 class="nm">No <i>Paddle</i></h2><p class="kick">A sailing boat game</p></div>
+    </div>
+    <div class="in lead">
+      <div class="txt">
+        <p>A sailing game for Android about reading the wind. Your oar is gone, so tack upwind, trim the sail, outsail pirates and sail home through storms, whirlpools and kraken fog. Race regattas, sail the Daily Voyage and take five boats, up to a three-masted galleon.</p>
+      </div>
+      <div class="txt">
+        <ul class="facts"><li>110 voyages</li><li>11 worlds</li><li>Daily voyage</li><li>Regattas</li></ul>
+        <p class="acts"><a class="go" data-app="io.github.manpreetgugga.boatify" href="https://play.google.com/store/apps/details?id=io.github.manpreetgugga.boatify&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio">Get it on Google Play</a></p><p class="also"><a href="no-paddle/">More about No Paddle</a><a href="https://github.com/manpreetgugga/boatify/blob/main/PRIVACY.md">Privacy policy</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec contact" id="contact">
+    <div class="in lead">
+      <div class="txt">
+        <h2>Want something built?</h2>
+        <p>We build Android apps and games from first idea to Google Play. Tell us what you have in mind.</p>
+      </div>
+      <ul class="ways">
+        <li><a href="mailto:manpreetsingh4501@gmail.com?subject=Project%20enquiry%20for%20Kpstn%20Studios"><span>Email</span>manpreetsingh4501@gmail.com</a></li>
+        <li><a href="tel:+918308302325"><span>Call</span>+91 83083 02325</a></li>
+        <li><a href="tel:+918600703466"><span>Call</span>+91 86007 03466</a></li>
+        <li><a href="https://www.youtube.com/@KapstnStudios/shorts"><span>YouTube</span>Watch our Shorts</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="in">
+    <ul>
+      <li><a href="paper-town/">Paper Town: origami adventure game</a></li>
+      <li><a href="tiffin-stack/">Tiffin Stack: food sort puzzle</a></li>
+      <li><a href="low-gear/">Low Gear: truck driving game</a></li>
+      <li><a href="boomlets/">Boomlets: pod blast puzzle game</a></li>
+      <li><a href="no-paddle/">No Paddle: sailing boat game</a></li>
+      <li><a href="tiny-courier/">Tiny Courier: relaxing puzzle game</a></li>
+      <li><a href="scanaria/">Scanaria: OCR app and document scanner</a></li>
     </ul>
-  </header>
-
-  <main>
-    <h2 class="label" id="apps"><b>Out now</b> On Google Play</h2>
-
-    <section class="app paper" id="paper-town" aria-labelledby="paper-name">
-      <div class="info">
-        <div class="top">
-          <img class="icon" src="assets/papertown-icon.webp" alt="" width="88" height="88">
-          <div>
-            <h3 class="name" id="paper-name">Paper Town<span class="badge">NEW</span></h3>
-            <p class="kicker">A 3D origami adventure</p>
-          </div>
-        </div>
-        <p class="desc">A letter has to reach the post box, and it is made of paper. Fold it into a frog to jump, a boat to cross a canal or a plane to glide over a gap, and refold it at any moment to get through a pop-up book of paper worlds.</p>
-        <ul class="chips">
-          <li>25 levels</li><li>6 worlds</li><li>18 origami folds</li><li>150 stars</li><li>Plays offline</li>
-        </ul>
-        <div>
-          <a class="go" data-app="com.kpstnstudios.papertown"
-             href="https://play.google.com/store/apps/details?id=com.kpstnstudios.papertown&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.6v18.8c0 .5.5.8.9.6l16.3-9.4c.4-.3.4-.9 0-1.2L4.9 2c-.4-.2-.9.1-.9.6Z"/></svg>
-            Get it on Google Play
-          </a>
-        </div>
-        <div><a class="policy" href="paper-town/">More about Paper Town</a> <span class="policy" aria-hidden="true">&nbsp;·&nbsp;</span> <a class="policy" href="paper-town/privacy/">Privacy policy</a></div>
-      </div>
-      <div class="media">
-        <img class="banner" src="assets/papertown-feature.webp" alt="Paper Town, Origami Delivery: a green origami frog on ruled notebook paper" width="1024" height="500">
-        <div class="shots wide" tabindex="0" role="group" aria-label="Paper Town screenshots">
-          <img src="assets/papertown-1.webp" alt="Paper Town: the frog on a street of notebook paper, under a striped awning" width="800" height="450" loading="lazy">
-          <img src="assets/papertown-2.webp" alt="Tide Market: the fish on a deck beside a sea channel" width="800" height="450" loading="lazy">
-          <img src="assets/papertown-3.webp" alt="Windy Peaks: the kite in the shelter of a paper screen" width="800" height="450" loading="lazy">
-          <img src="assets/papertown-4.webp" alt="Lantern Night: the lantern in a dark alley with a flame ahead" width="800" height="450" loading="lazy">
-          <img src="assets/papertown-5.webp" alt="Winter Card: the snowflake on snow, between rows of paper pines" width="800" height="450" loading="lazy">
-          <img src="assets/papertown-6.webp" alt="The Print Shop: the ball on blotting paper, facing a cardboard wall" width="800" height="450" loading="lazy">
-        </div>
-      </div>
-    </section>
-
-    <section class="app flip tiffin" id="tiffin-stack" aria-labelledby="tiffin-name">
-      <div class="info">
-        <div class="top">
-          <img class="icon" src="assets/tiffinstack-icon.webp" alt="" width="88" height="88">
-          <div>
-            <h3 class="name" id="tiffin-name"><span>Tiffin</span> Stack<span class="badge">NEW</span></h3>
-            <p class="kicker">A food sort puzzle</p>
-          </div>
-        </div>
-        <p class="desc">The night market is busy, and every customer wants a tiffin of steel lunch boxes stacked in a set order. Tap to lift a box, tap to drop it, and serve everyone before you run out of moves. No timers, and a fresh puzzle every day.</p>
-        <ul class="chips">
-          <li>2000 levels</li><li>Daily puzzle</li><li>No timers</li><li>One-tap controls</li><li>Plays offline</li>
-        </ul>
-        <div>
-          <a class="go" data-app="com.kpstnstudios.tiffinstack"
-             href="https://play.google.com/store/apps/details?id=com.kpstnstudios.tiffinstack&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.6v18.8c0 .5.5.8.9.6l16.3-9.4c.4-.3.4-.9 0-1.2L4.9 2c-.4-.2-.9.1-.9.6Z"/></svg>
-            Get it on Google Play
-          </a>
-        </div>
-        <div><a class="policy" href="tiffin-stack/">More about Tiffin Stack</a> <span class="policy" aria-hidden="true">&nbsp;·&nbsp;</span> <a class="policy" href="tiffin-stack/privacy/">Privacy policy</a></div>
-      </div>
-      <div class="media">
-        <img class="banner" src="assets/tiffinstack-feature.webp" alt="Tiffin Stack: steel lunch boxes stacked under night market lights" width="1024" height="500">
-        <div class="shots" tabindex="0" role="group" aria-label="Tiffin Stack screenshots">
-          <img src="assets/tiffinstack-1.webp" alt="Sort the lunch boxes: tap to lift, tap to drop" width="540" height="960" loading="lazy">
-          <img src="assets/tiffinstack-2.webp" alt="Serving orders close together for a combo" width="540" height="960" loading="lazy">
-          <img src="assets/tiffinstack-3.webp" alt="Rush hour: a harder board that pays double coins" width="540" height="960" loading="lazy">
-          <img src="assets/tiffinstack-4.webp" alt="Today's special: a fresh board every day" width="540" height="960" loading="lazy">
-          <img src="assets/tiffinstack-5.webp" alt="The level list: 2000 levels, up to 3 stars on each" width="540" height="960" loading="lazy">
-          <img src="assets/tiffinstack-6.webp" alt="The progress screen with stars, rush hours and the daily streak" width="540" height="960" loading="lazy">
-        </div>
-      </div>
-    </section>
-
-    <section class="app gear" id="low-gear" aria-labelledby="gear-name">
-      <div class="info">
-        <div class="top">
-          <img class="icon" src="assets/lowgear-icon.webp" alt="" width="88" height="88">
-          <div>
-            <h3 class="name" id="gear-name">Low Gear</h3>
-            <p class="kicker">A one-thumb truck driving game</p>
-          </div>
-        </div>
-        <p class="desc">Your delivery truck is loaded to the top and rolls on its own. Hold to brake, let go to roll. Take a bend too fast and parcels fly off the back; brake at the right moment and you roll into the yard with the whole load.</p>
-        <ul class="chips">
-          <li>60 levels</li><li>5 routes</li><li>180 stars</li><li>One-thumb controls</li><li>Plays offline</li>
-        </ul>
-        <div>
-          <a class="go" data-app="com.manpreetgugga.lowgear"
-             href="https://play.google.com/store/apps/details?id=com.manpreetgugga.lowgear&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.6v18.8c0 .5.5.8.9.6l16.3-9.4c.4-.3.4-.9 0-1.2L4.9 2c-.4-.2-.9.1-.9.6Z"/></svg>
-            Get it on Google Play
-          </a>
-        </div>
-        <div><a class="policy" href="low-gear/">More about Low Gear</a> <span class="policy" aria-hidden="true">&nbsp;·&nbsp;</span> <a class="policy" href="https://manpreetgugga.github.io/lowgear/privacy.html">Privacy policy</a></div>
-      </div>
-      <div class="media">
-        <img class="banner" src="assets/lowgear-feature.webp" alt="Low Gear: a red truck with parcels rolling downhill at sunset" width="1024" height="500">
-        <div class="shots" tabindex="0" role="group" aria-label="Low Gear screenshots">
-          <img src="assets/lowgear-1.webp" alt="A loaded truck on a cliff road: hold to brake, let go to roll" width="540" height="960" loading="lazy">
-          <img src="assets/lowgear-2.webp" alt="Truck Run in the rain: brake before the hairpin" width="540" height="960" loading="lazy">
-          <img src="assets/lowgear-3.webp" alt="Highway Run with a lorry ahead: traffic ahead, ease off" width="540" height="960" loading="lazy">
-          <img src="assets/lowgear-4.webp" alt="Ghat Run: give way on busy hill roads" width="540" height="960" loading="lazy">
-          <img src="assets/lowgear-5.webp" alt="Trail Run: mud tracks and loose parcels" width="540" height="960" loading="lazy">
-          <img src="assets/lowgear-6.webp" alt="A perfect delivery with three stars: deliver it all for 3 stars" width="540" height="960" loading="lazy">
-        </div>
-      </div>
-    </section>
-
-    <section class="app flip boom" id="boomlets" aria-labelledby="boom-name">
-      <div class="info">
-        <div class="top">
-          <img class="icon" src="assets/boomlets-icon.webp" alt="" width="88" height="88">
-          <div>
-            <h3 class="name" id="boom-name">Boomlets</h3>
-            <p class="kicker">A cozy 3D puzzle arcade game</p>
-          </div>
-        </div>
-        <p class="desc">Help Pip, a little sprout with a big fizz, clear 25 floating worlds. Drop a fizzy pod, step back and watch it pop in a plus-shaped blast that breaks crates, sets off other pods and sends critters packing. Every world adds a new twist and ends with a boss.</p>
-        <ul class="chips">
-          <li>150 levels</li><li>25 worlds</li><li>25 bosses</li><li>One-finger controls</li><li>Plays offline</li>
-        </ul>
-        <div>
-          <a class="go" data-app="com.manpreetgugga.boomlets"
-             href="https://play.google.com/store/apps/details?id=com.manpreetgugga.boomlets&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.6v18.8c0 .5.5.8.9.6l16.3-9.4c.4-.3.4-.9 0-1.2L4.9 2c-.4-.2-.9.1-.9.6Z"/></svg>
-            Get it on Google Play
-          </a>
-        </div>
-        <div><a class="policy" href="boomlets/">More about Boomlets</a> <span class="policy" aria-hidden="true">&nbsp;·&nbsp;</span> <a class="policy" href="https://manpreetgugga.github.io/boomlets/privacy.html">Privacy policy</a></div>
-      </div>
-      <div class="media">
-        <img class="banner" src="assets/boomlets-feature.webp" alt="Boomlets: Pip the sprout beside a fizzy pod" width="1024" height="500">
-        <div class="shots" tabindex="0" role="group" aria-label="Boomlets screenshots">
-          <img src="assets/boomlets-1.webp" alt="Pip drops a pod next to a critter: pop pods, outsmart the critters" width="540" height="960" loading="lazy">
-          <img src="assets/boomlets-2.webp" alt="A Boomlets boss battle" width="540" height="960" loading="lazy">
-          <img src="assets/boomlets-3.webp" alt="Six of the 25 bosses" width="540" height="960" loading="lazy">
-          <img src="assets/boomlets-4.webp" alt="25 worlds, each with its own twist" width="540" height="960" loading="lazy">
-          <img src="assets/boomlets-5.webp" alt="Tap to walk, double-tap to drop a pod" width="540" height="960" loading="lazy">
-          <img src="assets/boomlets-6.webp" alt="150 levels and 450 stars to collect" width="540" height="960" loading="lazy">
-        </div>
-      </div>
-    </section>
-
-    <section class="app courier" id="tiny-courier" aria-labelledby="courier-name">
-      <div class="info">
-        <div class="top">
-          <img class="icon" src="assets/tinycourier-icon.webp" alt="" width="88" height="88">
-          <div>
-            <h3 class="name" id="courier-name">Tiny Courier</h3>
-            <p class="kicker">A relaxing 3D puzzle game</p>
-          </div>
-        </div>
-        <p class="desc">A calm, cozy logic puzzle game for Android. A little walking mailbox has parcels to deliver: turn tiny floating clay islands, slide bridges, ride lifts and bring every parcel to its pad. No timers, no lives, no rush, and the puzzles play offline.</p>
-        <ul class="chips">
-          <li>460 levels</li><li>7 worlds</li><li>Offline puzzles</li><li>Hints and undo</li><li>Colour-blind friendly</li>
-        </ul>
-        <div>
-          <a class="go" data-app="com.manpreetgugga.tinycourier"
-             href="https://play.google.com/store/apps/details?id=com.manpreetgugga.tinycourier&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.6v18.8c0 .5.5.8.9.6l16.3-9.4c.4-.3.4-.9 0-1.2L4.9 2c-.4-.2-.9.1-.9.6Z"/></svg>
-            Get it on Google Play
-          </a>
-        </div>
-        <div><a class="policy" href="tiny-courier/">More about Tiny Courier</a> <span class="policy" aria-hidden="true">&nbsp;·&nbsp;</span> <a class="policy" href="https://github.com/manpreetgugga/toolcourier/blob/main/PRIVACY.md">Privacy policy</a></div>
-      </div>
-      <div class="media">
-        <img class="banner" src="assets/tinycourier-feature.webp" alt="Tiny Courier, a relaxing 3D puzzle game: a clay island floating in a lavender sky" width="1024" height="500">
-        <div class="shots" tabindex="0" role="group" aria-label="Tiny Courier screenshots">
-          <img src="assets/tinycourier-2.webp" alt="The Meadow world map" width="405" height="720" loading="lazy">
-          <img src="assets/tinycourier-3.webp" alt="A Tiny Courier puzzle level with springs" width="405" height="720" loading="lazy">
-          <img src="assets/tinycourier-4.webp" alt="A Harbour level" width="405" height="720" loading="lazy">
-          <img src="assets/tinycourier-5.webp" alt="A Frost Peaks level" width="405" height="720" loading="lazy">
-          <img src="assets/tinycourier-1.webp" alt="The main menu" width="405" height="720" loading="lazy">
-        </div>
-      </div>
-    </section>
-
-    <section class="app flip scanaria" id="scanaria" aria-labelledby="scanaria-name">
-      <div class="info">
-        <div class="top">
-          <img class="icon" src="assets/scanaria-icon.webp" alt="" width="88" height="88">
-          <div>
-            <h3 class="name" id="scanaria-name">Scanaria</h3>
-            <p class="kicker">OCR app &amp; document scanner</p>
-          </div>
-        </div>
-        <p class="desc">Every scan tool in one Android app. Turn photos into text with on-device OCR, scan documents to searchable PDFs, translate a menu through your camera, ask your documents questions and edit PDFs. Text scanning works offline; translation and the AI assistant need a one-time download.</p>
-        <ul class="chips">
-          <li>Image to text</li><li>Offline OCR</li><li>Scan to PDF</li><li>Photo translate</li><li>PDF editor</li><li>On-device AI</li>
-        </ul>
-        <div>
-          <a class="go" data-app="com.manpreet.fileocr"
-             href="https://play.google.com/store/apps/details?id=com.manpreet.fileocr&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.6v18.8c0 .5.5.8.9.6l16.3-9.4c.4-.3.4-.9 0-1.2L4.9 2c-.4-.2-.9.1-.9.6Z"/></svg>
-            Get it on Google Play
-          </a>
-        </div>
-        <div><a class="policy" href="scanaria/">More about Scanaria</a></div>
-      </div>
-      <div class="media">
-        <div class="shots" tabindex="0" role="group" aria-label="Scanaria screenshots">
-          <img src="assets/scanaria-1.webp" alt="Live camera translation of a menu" width="405" height="720" loading="lazy">
-          <img src="assets/scanaria-2.webp" alt="Scanaria OCR: turning a photo into text" width="405" height="720" loading="lazy">
-          <img src="assets/scanaria-3.webp" alt="Asking a document questions" width="405" height="720" loading="lazy">
-          <img src="assets/scanaria-4.webp" alt="Editing a PDF" width="405" height="720" loading="lazy">
-          <img src="assets/scanaria-5.webp" alt="The language list" width="405" height="720" loading="lazy">
-        </div>
-      </div>
-    </section>
-
-    <section class="app paddle" id="no-paddle" aria-labelledby="paddle-name">
-      <div class="info">
-        <div class="top">
-          <img class="icon" src="assets/nopaddle-icon.webp" alt="" width="88" height="88">
-          <div>
-            <h3 class="name" id="paddle-name">No <span>Paddle</span></h3>
-            <p class="kicker">A sailing boat game</p>
-          </div>
-        </div>
-        <p class="desc">A sailing game for Android about reading the wind. Your oar is gone, so tack upwind, trim the sail, outsail pirates and sail home through storms, whirlpools and kraken fog. Race regattas, sail the Daily Voyage and take five boats, up to a three-masted galleon.</p>
-        <ul class="chips">
-          <li>110 voyages</li><li>11 worlds</li><li>Daily voyage</li><li>Regattas</li>
-        </ul>
-        <div>
-          <a class="go" data-app="io.github.manpreetgugga.boatify"
-             href="https://play.google.com/store/apps/details?id=io.github.manpreetgugga.boatify&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 2.6v18.8c0 .5.5.8.9.6l16.3-9.4c.4-.3.4-.9 0-1.2L4.9 2c-.4-.2-.9.1-.9.6Z"/></svg>
-            Get it on Google Play
-          </a>
-        </div>
-        <div><a class="policy" href="no-paddle/">More about No Paddle</a> <span class="policy" aria-hidden="true">&nbsp;·&nbsp;</span> <a class="policy" href="https://github.com/manpreetgugga/boatify/blob/main/PRIVACY.md">Privacy policy</a></div>
-      </div>
-      <div class="media">
-        <img class="banner" src="assets/nopaddle-feature.webp" alt="No Paddle sailing game: a small boat sailing by the wind" width="1024" height="500" loading="lazy">
-        <div class="shots wide" tabindex="0" role="group" aria-label="No Paddle screenshots">
-          <img src="assets/nopaddle-1.webp" alt="No Paddle sailing boat game: outsailing a pirate brig" width="800" height="450" loading="lazy">
-          <img src="assets/nopaddle-2.webp" alt="The kraken" width="800" height="450" loading="lazy">
-          <img src="assets/nopaddle-3.webp" alt="Sailing through a storm" width="800" height="450" loading="lazy">
-          <img src="assets/nopaddle-4.webp" alt="Dolphins alongside the boat" width="800" height="450" loading="lazy">
-        </div>
-      </div>
-    </section>
-
-    <section class="contact" id="contact" aria-labelledby="contact-title">
-      <p class="eyebrow">Work with us</p>
-      <h2 id="contact-title">Want something built?</h2>
-      <p class="lead">We build Android apps and games from first idea to Google Play. Tell us what you have in mind.</p>
-      <div class="ways">
-        <a class="way mail" href="mailto:manpreetsingh4501@gmail.com?subject=Project%20enquiry%20for%20Kpstn%20Studios">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3.500 6.500h17v11h-17zm0 .5 8.500 6 8.500-6"/></svg>
-          <span><small>Email</small><b>manpreetsingh4501@gmail.com</b></span>
-        </a>
-        <a class="way" href="https://www.youtube.com/@KapstnStudios/shorts" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M2.500 8.500a3 3 0 0 1 3-3h13a3 3 0 0 1 3 3v7a3 3 0 0 1-3 3h-13a3 3 0 0 1-3-3z"/><path fill="currentColor" d="M10 9v6l5-3z"/></svg>
-          <span><small>YouTube</small><b>Watch our Shorts</b></span>
-        </a>
-        <a class="way" href="tel:+918308302325">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6.500 3.500h3l1.500 4-2 1.500a11 11 0 0 0 5 5l1.500-2 4 1.500v3a2 2 0 0 1-2 2A15 15 0 0 1 4.500 5.500a2 2 0 0 1 2-2Z"/></svg>
-          <span><small>Call</small><b>+91 83083 02325</b></span>
-        </a>
-        <a class="way" href="tel:+918600703466">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6.500 3.500h3l1.500 4-2 1.500a11 11 0 0 0 5 5l1.500-2 4 1.500v3a2 2 0 0 1-2 2A15 15 0 0 1 4.500 5.500a2 2 0 0 1 2-2Z"/></svg>
-          <span><small>Call</small><b>+91 86007 03466</b></span>
-        </a>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <p><a href="paper-town/">Paper Town: origami adventure game</a> · <a href="tiffin-stack/">Tiffin Stack: food sort puzzle</a> · <a href="low-gear/">Low Gear: truck driving game</a> · <a href="boomlets/">Boomlets: pod blast puzzle game</a> · <a href="no-paddle/">No Paddle: sailing boat game</a> · <a href="tiny-courier/">Tiny Courier: relaxing puzzle game</a> · <a href="scanaria/">Scanaria: OCR app and document scanner</a></p>
-    <p>
-      <a href="https://play.google.com/store/apps/details?id=com.kpstnstudios.papertown">Paper Town on Google Play</a> ·
-      <a href="https://play.google.com/store/apps/details?id=com.kpstnstudios.tiffinstack">Tiffin Stack on Google Play</a> ·
-      <a href="https://play.google.com/store/apps/details?id=com.manpreetgugga.lowgear">Low Gear on Google Play</a> ·
-      <a href="https://play.google.com/store/apps/details?id=com.manpreetgugga.boomlets">Boomlets on Google Play</a> ·
-      <a href="https://play.google.com/store/apps/details?id=com.manpreetgugga.tinycourier">Tiny Courier on Google Play</a> ·
-      <a href="https://play.google.com/store/apps/details?id=com.manpreet.fileocr">Scanaria on Google Play</a> ·
-      <a href="https://play.google.com/store/apps/details?id=io.github.manpreetgugga.boatify">No Paddle on Google Play</a>
-    </p>
-    <p><a href="https://play.google.com/store/apps/developer?id=Kpstn+Studios">All apps by Kpstn Studios</a> · <a href="https://www.youtube.com/@KapstnStudios/shorts">Kpstn Studios on YouTube</a></p>
-    <p>© 2026 Kpstn Studios</p>
-  </footer>
-</div>
+    <ul>
+      <li><a data-app="com.kpstnstudios.papertown" href="https://play.google.com/store/apps/details?id=com.kpstnstudios.papertown&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio">Paper Town on Google Play</a></li>
+      <li><a data-app="com.kpstnstudios.tiffinstack" href="https://play.google.com/store/apps/details?id=com.kpstnstudios.tiffinstack&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio">Tiffin Stack on Google Play</a></li>
+      <li><a data-app="com.manpreetgugga.lowgear" href="https://play.google.com/store/apps/details?id=com.manpreetgugga.lowgear&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio">Low Gear on Google Play</a></li>
+      <li><a data-app="com.manpreetgugga.boomlets" href="https://play.google.com/store/apps/details?id=com.manpreetgugga.boomlets&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio">Boomlets on Google Play</a></li>
+      <li><a data-app="com.manpreetgugga.tinycourier" href="https://play.google.com/store/apps/details?id=com.manpreetgugga.tinycourier&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio">Tiny Courier on Google Play</a></li>
+      <li><a data-app="com.manpreet.fileocr" href="https://play.google.com/store/apps/details?id=com.manpreet.fileocr&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio">Scanaria on Google Play</a></li>
+      <li><a data-app="io.github.manpreetgugga.boatify" href="https://play.google.com/store/apps/details?id=io.github.manpreetgugga.boatify&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio">No Paddle on Google Play</a></li>
+    </ul>
+    <ul>
+      <li><a href="https://play.google.com/store/apps/developer?id=Kpstn+Studios">All apps by Kpstn Studios</a></li>
+      <li><a href="https://www.youtube.com/@KapstnStudios/shorts">Kpstn Studios on YouTube</a></li>
+      <li>© 2026 Kpstn Studios</li>
+    </ul>
+  </div>
+</footer>
 <script>
 // On Android, open the Play Store app itself: Instagram's in-app browser
 // would otherwise show the Play website. Elsewhere the plain link stays.
@@ -641,6 +581,70 @@ if (/Android/i.test(navigator.userAgent)) {
       encodeURIComponent(a.href) + ';end';
   });
 }
+</script>
+<script>
+(function () {
+  var boxes = [].slice.call(document.querySelectorAll('.box'));
+  var wide = matchMedia('(min-width:900px)');
+  var calm = matchMedia('(prefers-reduced-motion:reduce)').matches ||
+    !!(navigator.connection && navigator.connection.saveData);
+  var paused = calm;
+  var clips = [].slice.call(document.querySelectorAll('video[data-src]'));
+
+  // Clips load and run only while they are on screen (and their box is open).
+  function sync(v) {
+    var box = v.closest('.box');
+    if (!paused && v.seen && (!box || box.classList.contains('open'))) {
+      if (!v.src) v.src = v.getAttribute('data-src');
+      var p = v.play();
+      if (p) p.catch(function () {});
+    } else {
+      v.pause();
+    }
+  }
+  function all() { clips.forEach(sync); }
+
+  function open(box, on) {
+    boxes.forEach(function (b) {
+      var o = b === box && on;
+      b.classList.toggle('open', o);
+      b.querySelector('.spine').setAttribute('aria-expanded', o);
+    });
+    all();
+  }
+
+  boxes.forEach(function (box) {
+    var spine = box.querySelector('.spine'), timer;
+    spine.addEventListener('click', function () {
+      if (wide.matches) return open(box, true);
+      // Stacked on a phone: keep the tapped bar under the finger.
+      var y = spine.getBoundingClientRect().top;
+      open(box, !box.classList.contains('open'));
+      scrollBy({ top: spine.getBoundingClientRect().top - y, behavior: 'instant' });
+    });
+    box.addEventListener('pointerenter', function (e) {
+      if (e.pointerType !== 'mouse' || !wide.matches) return;
+      timer = setTimeout(function () { open(box, true); }, 180);
+    });
+    box.addEventListener('pointerleave', function () { clearTimeout(timer); });
+  });
+  wide.addEventListener('change', function () {
+    if (wide.matches && !document.querySelector('.box.open')) open(boxes[0], true);
+  });
+
+  var btn = document.querySelector('.motion');
+  function label() { btn.textContent = paused ? 'Play clips' : 'Pause clips'; }
+  btn.hidden = false;
+  label();
+  btn.addEventListener('click', function () { paused = !paused; label(); all(); });
+
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { e.target.seen = e.isIntersecting; sync(e.target); });
+    }, { threshold: 0.2 });
+    clips.forEach(function (v) { io.observe(v); });
+  }
+})();
 </script>
 </body>
 </html>
